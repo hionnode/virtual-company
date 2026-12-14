@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual company mockups</title>
+<meta name="claude:search" content="Clickable mockups of a simulated workplace for learning a codebase: a team chat with channels, direct messages, a sit-down request form and a weekly time budget, and a ticket board with lists, cards, test checklists, hint badges and an activity log. Looks like a chat app and a kanban board side by side.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#666,#9a9a9a);--line:light-dark(#e2e2e2,#2a2a2a);--soft:light-dark(#f4f4f4,#181818);--side:light-dark(#111,#050505);--sideink:#d8d8d8;--red:#e4002b;--card:light-dark(#fff,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;padding:20px 20px 12px;border-top:6px solid var(--ink)}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.05;margin:0;font-stretch:112%;font-weight:800}
+.note{color:var(--mute);font-size:13px;margin:4px 0 0}
+nav{display:flex;gap:4px}
+nav a{padding:10px 16px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;min-height:44px}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+.view{display:none;padding:0 20px 24px}.view.on{display:block}
+/* chat */
+.app{display:grid;grid-template-columns:230px minmax(0,1fr);border:1px solid var(--line);height:min(640px,80vh)}
+.side{background:var(--side);color:var(--sideink);padding:14px 8px;overflow:auto}
+.ws{font-weight:800;color:#fff;padding:0 8px 12px;font-size:17px}
+.side h3{font-size:12px;color:#8a8a8a;margin:14px 8px 4px;font-weight:600}
+.side button{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:6px 8px;min-height:36px;cursor:pointer;border-radius:4px}
+.side button:hover{background:#222}.side button.on{background:var(--red);color:#fff}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;border:1.5px solid #8a8a8a}.dot.av{background:#3bb273;border-color:#3bb273}.dot.busy{background:#d9a400;border-color:#d9a400}
+.role{color:#8a8a8a;font-size:12px;margin-left:auto}.on .role{color:#fff}
+.main{display:flex;flex-direction:column;overflow:hidden}
+.top{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.top b{font-size:17px}
+.meter{display:flex;align-items:center;gap:8px;font-size:13px}
+.bar{width:120px;height:8px;background:var(--soft);border:1px solid var(--line)}.bar i{display:block;height:100%;background:var(--red)}
+.msgs{flex:1;overflow:auto;padding:12px 16px}
+.m{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;padding:8px 0}
+.av{width:36px;height:36px;border-radius:6px;display:grid;place-items:center;font-weight:800;color:#fff}
+.m .who{font-weight:700}.m .who small{font-weight:400;color:var(--mute);margin-left:6px}
+.src{border:2px dashed var(--mute);padding:10px 12px;margin:6px 0;background:var(--soft);font-size:14px}
+.src b{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.chip{display:inline-block;font-size:12px;border:1px solid var(--line);padding:1px 8px;margin-top:4px;border-radius:10px}
+.chip.ok{border-color:#3bb273;color:#2c8a59}.chip.bad{border-color:var(--red);color:var(--red)}
+.thread{font-size:13px;color:var(--red);font-weight:600;margin-top:4px}
+.sit{border-top:1px solid var(--line);padding:12px 16px;background:var(--soft)}
+.sit h4{margin:0 0 8px;font-size:15px}
+.sit label{display:block;font-size:13px;font-weight:600;margin-top:6px}
+.sit textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:6px 8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.btn{min-height:44px;padding:0 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.compose{border-top:1px solid var(--line);padding:10px 16px}
+.compose input{width:100%;font:16px inherit;font-family:inherit;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+/* board */
+.lists{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
+.list{flex:0 0 250px;background:var(--soft);border:1px solid var(--line);padding:10px}
+.list h3{margin:0 0 8px;font-size:15px;display:flex;justify-content:space-between}
+.list h3 span{color:var(--mute);font-weight:400}
+.card{background:var(--card);border:1px solid var(--line);padding:10px;margin-bottom:8px;cursor:pointer;width:100%;text-align:left;font:inherit;color:inherit;display:block}
+.card:hover,.card:focus-visible{border-color:var(--ink)}
+.lab{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;margin:0 4px 6px 0;color:#fff}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mute);margin-top:8px}
+.hint{font-weight:800;color:var(--red)}
+.mini{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff}
+dialog{max-width:640px;width:calc(100% - 32px);border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:0}
+dialog::backdrop{background:#0008}
+.dh{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.dh h2{margin:0;font-size:22px;line-height:1.15}
+.db{padding:12px 20px 20px;max-height:70vh;overflow:auto}
+.db h4{margin:14px 0 4px;font-size:14px}
+.db ul{margin:0;padding-left:18px}
+.pass{color:#2c8a59;font-weight:700}.fail{color:var(--red);font-weight:700}
+.x{background:none;border:0;font-size:24px;cursor:pointer;color:inherit;min-width:44px;min-height:44px}
+@media(max-width:700px){.app{grid-template-columns:1fr;height:auto}.side{max-height:220px}.msgs{max-height:60vh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div><h1>Virtual company mockups</h1><p class="note">Sample content: a fictional company, fictional people and made-up tickets. Real artefacts would appear only inside dashed source cards.</p></div>
+<nav><a href="#chat" id="t-chat">Team chat</a><a href="#board" id="t-board">Ticket board</a></nav>
+</header>
+
+<section class="view" id="chat">
+<div class="app">
+<aside class="side" id="side"></aside>
+<div class="main">
+<div class="top"><b id="ctitle"></b><div id="cextra"></div></div>
+<div class="msgs" id="msgs"></div>
+<div id="cfoot"></div>
+</div>
+</div>
+</section>
+
+<section class="view" id="board">
+<p class="note">Click a card to open it. Hint badge = the highest hint rung used.</p>
+<div class="lists" id="lists"></div>
+</section>
+
+<dialog id="dlg"><div class="dh"><h2 id="dt"></h2><button class="x" id="dx" type="button" aria-label="Close">×</button></div><div class="db" id="dbody"></div></dialog>
+
+<script>
+{
+const P={lena:{n:'Lena',r:'Manager',c:'#2a6fdb',s:'av'},brad:{n:'Brad',r:'Coworker',c:'#8a5a2b',s:'av'},ines:{n:'Ines',r:'Senior',c:'#1f8f6a',s:'busy'},tomas:{n:'Tomas',r:'Staff',c:'#6b3fa0',s:''},you:{n:'You',r:'',c:'#111'},ci:{n:'ci-bot',r:'',c:'#777'}};
+const SRC='<div class="src"><b>From the project\'s history: review on the original PR</b>The reviewer\'s verbatim comment appears here, attributed. The link is held until the ticket is Done.</div>';
+const CH={
+general:{t:'# general',m:[['lena','Welcome aboard. First job: get the snapshot building and the unit tests running. Shout in #eng if setup fights you.','Mon']]},
+eng:{t:'# eng',m:[['brad','You re-read the hook config on every delivery? That\'s your slowness. Cache it.','10:02','<span class="chip">Claim 1 · open</span>'],['you','Profiled it: the config read is 0.2 ms of a 1.4 s delivery. The time is the client\'s default timeout. Profile attached.','10:31','<span class="chip ok">Claim 1 · settled with a profile</span>'],['brad','Whatever. Ship it.','10:33',SRC],['ines','Nice use of the profiler.','10:40']]},
+standup:{t:'# standup',m:[['lena','Morning. What\'s the plan? Done / next / blocked / confidence.','09:00'],['you','Done: reproduced the slow-receiver hang. Next: cap the delivery timeout. Blocked: no. Confidence: medium.','09:06'],['lena','Good. If the cap needs a new config option, flag it before you add one.','09:08','<div class="thread">2 replies</div>']]},
+incidents:{t:'# incidents',m:[['lena','Incident: users report duplicate webhook deliveries after upgrading. Park your current card; this is top of Up next. Postmortem when fixed, half a page.','14:12','<span class="chip bad">Interrupt</span>']]},
+ci:{t:'# ci',m:[['ci','run 7 · TestDeliverTimeout <b class="fail">fail</b> · 2 of 5 visible passing · hidden: 3','11:20'],['ci','run 8 · TestDeliverTimeout <b class="pass">pass</b> · 4 of 5 visible passing','11:47']]},
+lena:{t:'Lena · Manager',dm:1,m:[['lena','Ping me if you\'re stuck for more than a session. "Almost done" isn\'t an update.','Mon']]},
+brad:{t:'Brad · Coworker',dm:1,m:[['brad','u around? my test is flaky, pretty sure it\'s your change','12:01']]},
+ines:{t:'Ines · Senior',dm:1,sit:1,m:[['ines','Look at the delivery loop in the webhook service.','11:22','<span class="chip">Hint rung 1</span>'],['ines','This comment in the issue thread is the one you want.','11:50','<span class="chip">Hint rung 2</span><div class="src"><b>From the project\'s history: a comment in the issue thread</b>Verbatim, attributed. It points the way without solving it.</div>']]},
+tomas:{t:'Tomas · Staff engineer',dm:1,staff:1,m:[['tomas','Pre-read on your agenda: question 2 is the good one. Bring the two designs you\'re weighing. Question 1 is a bug; take it to Ines.','Tue']]}
+};
+let cur='eng';
+const side=document.getElementById('side'),msgs=document.getElementById('msgs'),foot=document.getElementById('cfoot');
+function drawSide(){
+ const ch=['general','eng','standup','incidents','ci'].map(k=>`<button type="button" data-c="${k}" class="${k===cur?'on':''}"># ${k}</button>`).join('');
+ const dm=['lena','brad','ines','tomas'].map(k=>`<button type="button" data-c="${k}" class="${k===cur?'on':''}"><span class="dot ${P[k].s}"></span>${P[k].n}<span class="role">${P[k].r}</span></button>`).join('');
+ side.innerHTML='<div class="ws">Forgeworks</div><h3>Channels</h3>'+ch+'<h3>Direct messages</h3>'+dm;
+}
+function drawChat(){
+ const c=CH[cur];
+ document.getElementById('ctitle').textContent=c.t;
+ const ex=document.getElementById('cextra');
+ ex.innerHTML=c.staff?'<div class="meter">5 of 8 exchanges left this week<span class="bar"><i style="width:62%"></i></span></div>':c.sit?'<div class="meter">Sit-downs on this ticket: 1 of 3 used</div>':'';
+ msgs.innerHTML=c.m.map(([w,t,tm,x])=>`<div class="m"><div class="av" style="background:${P[w].c}">${P[w].n[0]}</div><div><div class="who">${P[w].n}<small>${tm}</small></div><div>${t}</div>${x||''}</div></div>`).join('');
+ if(c.sit){
+  foot.innerHTML='<form class="sit" id="sitf"><h4>Ask Ines to sit down with you</h4><label for="f1">What I tried</label><textarea id="f1"></textarea><label for="f2">What I expected</label><textarea id="f2"></textarea><label for="f3">What happened</label><textarea id="f3"></textarea><label for="f4">My current guess</label><textarea id="f4"></textarea><div class="row"><button class="btn" id="sitb" type="button" disabled>Request sit-down</button><span class="note" id="sitn">All four fields first. A vague form gets "come back when you\'ve narrowed it".</span></div></form>';
+  const fs=[...foot.querySelectorAll('textarea')],b=document.getElementById('sitb');
+  fs.forEach(f=>f.addEventListener('input',()=>{b.disabled=!fs.every(x=>x.value.trim().length>8)}));
+  b.addEventListener('click',()=>{document.getElementById('sitn').textContent='Requested. Ines opens the sit-down when she is free; this uses 2 of 3.';b.disabled=true});
+ }else if(c.staff){
+  foot.innerHTML='<form class="sit"><h4>Agenda for this week\'s slot</h4><label for="ag">Post the agenda before the slot opens. A sharp question gets the most out of it.</label><textarea id="ag">1. Why does my delivery test hang?\n2. Retry inside the request, or hand it to the queue? Trade-off: latency vs a second moving part.</textarea><div class="row"><button class="btn" type="button" disabled>Slot opens Thursday</button></div></form>';
+ }else foot.innerHTML='<div class="compose"><input aria-label="Message" placeholder="Message '+c.t.replace(/ ·.*/,'')+'"></div>';
+}
+side.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;drawSide();drawChat()});
+drawSide();drawChat();
+
+const L={bug:'#555',feature:'#2a6fdb',incident:'#e4002b',auth:'#1f8f6a',webhooks:'#8a5a2b',indexer:'#6b3fa0',api:'#3b7d9c'};
+const B=[
+ ['Backlog',[{t:'Mirror sync ignores proxy settings',l:['bug','api'],a:'',k:'0/3'},{t:'Paginate the org members endpoint',l:['feature','api'],a:'',k:'0/4'}]],
+ ['Up next',[{t:'Duplicate webhook deliveries after upgrade',l:['incident','webhooks'],a:'you',k:'0/2'}]],
+ ['In progress',[{id:'p',t:'Webhook delivery hangs on a slow receiver',l:['bug','webhooks'],a:'you',k:'4/5',h:2},{t:'Flaky test in repo archive',l:['bug'],a:'brad',k:'1/2'}]],
+ ['In review',[{t:'Issue search misses closed issues',l:['bug','indexer'],a:'you',k:'4/4',h:1}]],
+ ['Done',[{id:'d',t:'Session cookie not cleared on logout',l:['bug','auth'],a:'you',k:'3/3',h:0},{t:'Bump the ORM version',l:['feature'],a:'ines',k:'2/2'}]]
+];
+document.getElementById('lists').innerHTML=B.map(([n,cs])=>`<div class="list"><h3>${n}<span>${cs.length}</span></h3>${cs.map(c=>`<button type="button" class="card" data-id="${c.id||''}">${c.l.map(x=>`<span class="lab" style="background:${L[x]}">${x}</span>`).join('')}<div>${c.t}</div><div class="meta"><span>tests ${c.k}${c.h!=null?` · <span class="hint">R${c.h}</span>`:''}</span>${c.a?`<span class="mini" style="background:${P[c.a].c}">${P[c.a].n[0]}</span>`:''}</div></button>`).join('')}</div>`).join('');
+const D={
+ p:{t:'Webhook delivery hangs on a slow receiver',b:`<p>A receiver that accepts the connection but never answers holds a delivery worker forever. Other hooks back up behind it.</p><p class="note">Original issue: held until Done.</p><h4>Acceptance tests</h4><ul><li class="pass">TestDeliverSuccess</li><li class="pass">TestDeliverRetriesOn5xx</li><li class="pass">TestDeliverRecordsStatus</li><li class="pass">TestDeliverTimeout</li><li class="fail">TestDeliverDoesNotBlockOthers</li><li>+ 3 hidden tests</li></ul><h4>Activity</h4><ul><li>Moved to In progress · main moved to the fix's parent commit</li><li>Runs 1–6: 2 of 5 passing</li><li>Hint rung 1 (Ines, DM) after run 2</li><li>Hint rung 2 (Ines, DM + source card) after run 4</li><li>Brad claim 1 "cache the config": settled false, with a profile</li><li>Run 8: 4 of 5 passing</li></ul>`},
+ d:{t:'Session cookie not cleared on logout',b:`<p>Done. The issue thread is now open.</p><h4>Your diff next to upstream's</h4><p>Both clear the cookie in the logout handler. Upstream also expires it on the client; yours did not. Hidden test 2 caught it on your first run.</p><h4>The real review</h4><div class="src"><b>From the project's history: review on the original PR</b>Verbatim comment, attributed, with its link.</div><h4>What happened next</h4><p>Later PRs that changed or reverted this fix, with links.</p><h4>Debrief</h4><ul><li>Hints used: none</li><li>Coworker claims: none (before ticket 3)</li></ul>`}
+};
+const dlg=document.getElementById('dlg');
+document.getElementById('lists').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const d=D[c.dataset.id]||{t:c.querySelector('div').textContent,b:'<p class="note">Open the two cards marked "you" in In progress and Done for the full detail.</p>'};document.getElementById('dt').textContent=d.t;document.getElementById('dbody').innerHTML=d.b;dlg.showModal()});
+document.getElementById('dx').addEventListener('click',()=>dlg.close());
+
+function route(){const v=location.hash==='#board'?'board':'chat';for(const s of ['chat','board']){document.getElementById(s).classList.toggle('on',s===v);const t=document.getElementById('t-'+s);s===v?t.setAttribute('aria-current','page'):t.removeAttribute('aria-current')}}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
