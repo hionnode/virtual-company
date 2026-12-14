@@ -8,7 +8,7 @@ The learner joins a fictional company that builds a real project. They are onboa
 |---|---|---|
 | Manager | Asks for status. Re-prioritises | Status updates, estimates, raising a blocker early |
 | Mid-level coworker | Curt, dismissive, and scripted to be wrong some of the time | Checking a confident claim instead of deferring to it |
-| Senior | Brilliant and supportive. Terse in DMs, detailed when you sit down with a written account of what you tried | Asking a good question. Delivers the hint ladder |
+| Senior | Brilliant and supportive. Terse in DMs, detailed when you sit down with a written account of what you tried. Grows into a mentor; tutors past concepts with a vendored Socratic-tutor skill | Asking a good question. Delivers the hint ladder |
 | Staff engineer | A stronger, scarcer model. About 40 minutes a week at entry, more as you climb | Design judgment, grounded in the project's real design history |
 
 Progress is a level ladder earned from logged evidence: hints used, hidden tests passed, coworker claims correctly settled, quality of status updates.

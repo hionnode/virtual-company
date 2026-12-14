@@ -316,6 +316,7 @@ All four are fictional and say so if asked. None carries the name, handle or wor
 - Sit-downs per ticket are capped by level and shrink as the learner climbs.
 - Architecture questions get "take that to the staff slot".
 - **Graduates to mentor as the learner climbs** (section 10). Help on tickets shrinks; the relationship deepens. L1: hint-giver. L2: reviewer, with feedback on *how* the learner works (questions asked, debugging habits), not only on the code. L3: mentor, with one 1:1 per ticket arc on growth and no ticket hints. L4: sponsor, who backs the promotion packet in writing and pairs with the learner as a peer. The mentor's feedback cites log lines, the same evidence as promotion. **(judgment)**
+- **Tutoring mode** (owner decision, 2026-12-14). The senior runs Jane Street's MIT-licensed `socratic-tutor` skill, vendored at `cast/skills/socratic-tutor/`: a diagnostic, a 0-5 skill map, one question at a time, direct explanation only after 2-3 failed attempts, strict levelling and spaced review. Wrapped rules: topics only from closed tickets (look back, never ahead, so it cannot bypass the hint ladder); sessions budgeted per arc by level (L1 a short quiz per arc, L2 full sessions, L3+ the mentor 1:1 is a tutoring session); "just tell me" logged like rung 5; the skill map goes to the logs as promotion evidence. A separate tutor character was considered and rejected: real teams rarely have one, and the warm senior growing into a teacher is the arc the design wants. **(judgment on the wrapping rules)**
 
 ### 4.4 Staff engineer
 
