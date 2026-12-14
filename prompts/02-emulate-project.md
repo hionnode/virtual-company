@@ -236,4 +236,4 @@ REPORT.md
 
 ## Worked example inputs
 
-`PROJECT_URL=https://github.com/go-gitea/gitea`, candidate snapshot `v1.13.0` (released 2020-12-02, https://github.com/go-gitea/gitea/releases/tag/v1.13.0; `go.mod` at that tag declares `go 1.14`). Whether that tag builds on a current Go toolchain is unverified; step 2 exists to find out.
+`PROJECT_URL=https://github.com/go-gitea/gitea`, candidate snapshot `v1.13.0` (released 2020-12-02, https://github.com/go-gitea/gitea/releases/tag/v1.13.0; `go.mod` at that tag declares `go 1.14`). A CI build test on 2026-12-14 found it builds on Go 1.15–1.27 (Linux and Apple Silicon) with 4 known failing tests; see `docs/build-tests/gitea-v1.13.0.md`. Step 2 still runs, on the operator's machine, and should reproduce that baseline.
