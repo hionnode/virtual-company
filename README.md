@@ -2,6 +2,8 @@
 
 Turn a long-lived open-source project's public history into a simulated job.
 
+> **You're not dumb. You just lack the prerequisites.** When the learner is stuck, the system's first move is to find the missing prerequisite and teach it, never to lower the bar or blame the learner.
+
 The learner joins a fictional company that builds a real project. They are onboarded onto a historical snapshot of its codebase and work real issues that were fixed after that snapshot. A ticket is done when the tests from the real fix pass, the same task shape SWE-bench uses to evaluate models ([arXiv:2310.06770](https://arxiv.org/abs/2310.06770)), given to a person. Around the work sits a fictional cast of four:
 
 | Character | What they do | What it teaches |

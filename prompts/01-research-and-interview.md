@@ -39,6 +39,9 @@ Ask in this order. Skip any question already answered. Offer two to four concret
 7. **Pressure.** One character is a mid-level coworker who is curt, sometimes dismissive, and sometimes wrong on purpose so that you learn to check claims. It is scripted, professional only, and has a dial. Where do you want to start: off, mild, or standard?
 8. **Tools.** Will you use an AI coding assistant during the exercise, and do you want rules about what it may do? (Explain only; write code with declaration; no rule.)
 9. **Mentor.** Is there a person who can hold the hidden material and occasionally play the senior? (Yes, named role only; no.)
+10. **Failure mode.** When you have tried to learn something on your own before, how did it usually go wrong? (Fizzled out after a few weeks; crammed before a deadline; watched and read without building; dropped it when life got busy.) This tunes the cast: more frequent manager check-ins for fizzling, first tickets with almost no reading for over-consuming.
+
+After the questions, offer a **placement check**: five to eight short questions or tiny exercises on the target language's core concepts, easy to hard, no notes. Record which concepts are mastered, shaky or missing in the brief as `placement:`. It sets the prerequisite frontier for ticket assignment (system design 5.1). The person may skip it; then assume nothing beyond basic syntax.
 
 Stop rules for the interview:
 
@@ -46,7 +49,7 @@ Stop rules for the interview:
 - If an answer is "not sure" twice in a row, stop asking about that topic, choose a conservative default, and say which default you chose.
 - If the person names a specific project at any point, finish questions 2, 3, 5 and 7 only, then research that project plus two alternatives for comparison.
 - If the person's language comfort is "never used it", say that the exercise assumes basic syntax and recommend a short language introduction first; continue only if they want to proceed anyway.
-- Never exceed 9 questions. After the ninth, proceed with defaults for what is missing and list them.
+- Never exceed 10 questions. After the tenth, proceed with defaults for what is missing and list them.
 
 After the interview, restate what you heard in five lines or fewer and ask for corrections once. That confirmation is not a question for the budget.
 

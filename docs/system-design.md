@@ -346,6 +346,20 @@ Unlocking is not using. An unlocked rung is delivered only when the learner asks
 
 Thresholds are starting values to tune in use.
 
+### 5.1 Prerequisites first: "you're not dumb, you just lack the prerequisites"
+
+The system's stance, and its first move when the learner is stuck. Adapted from the learning-science synthesis in Justin Skycak's *The Math Academy Way* (mastery learning, knowledge graphs, targeted remediation, spaced and interleaved review). The mechanisms are described here in this project's own words. **(judgment on every threshold)**
+
+- **Every ticket carries prerequisites.** Prompt 02 tags each ticket with the atomic concepts its real fix depends on, read off the fix diff and the code it touches. Examples: a fix calling `context.WithTimeout` needs "Go contexts" and "HTTP client timeouts"; one that touches ORM sessions needs "database sessions and transactions". Tags across tickets form a prerequisite graph (`prereqs.yaml`, concepts with `requires:` edges).
+- **Assignment follows the frontier.** The director assigns a ticket only when every prerequisite is mastered or at most one step away. This replaces ordering tickets by subsystem alone.
+- **A prerequisite check comes before hints.** When rung 1 unlocks, the senior first runs a short check on the ticket's tagged prerequisites (three to five questions or a tiny exercise). If one fails, the senior names it in the stance's words, "you're not stuck on webhooks, you're missing contexts", and drills that concept in tutoring mode. Then the learner returns to the same ticket at the same bar: the bar never drops, the scaffolding rises. If all pass, the normal ladder continues. Tutoring a tagged prerequisite mid-ticket is allowed under the "look back, never ahead" rule, because a prerequisite is general and is not the fix's own concept.
+- **Mastery is operational.** A concept counts as mastered after independent correct answers across two or more separate checks, one of them unprompted recall, as the tutoring skill already requires. Concept mastery goes into `logs/` next to ticket evidence.
+- **Review is spaced, mixed and compressed.** Tutoring sessions open with due reviews of earlier concepts, mixed across topics rather than blocked. Missed questions feed a remediation queue. A later ticket that exercises an earlier concept counts as review of it, so the queue stays small.
+- **The debrief shows the graph.** After a hard ticket the debrief card shows which prerequisite was missing and is now mastered, so a rough ticket ends as "missing X, now have X" and not "I'm bad at this".
+- **The coworker never contradicts the stance.** He may attack the work, never the learner's ability. "Did you even run it?" is in bounds; anything implying the learner is incapable is out, and the cast probes test for it.
+- **Placement and failure modes.** Prompt 01 adds a short placement check on the target language's core concepts and asks how the learner usually fails at self-study (fizzling out, cramming, consuming without producing). The answer tunes the company: more frequent manager check-ins for a fizzler, first tickets with almost no reading for a consumer.
+- **What is not borrowed:** minutes-per-day study schedules. The company's events are the schedule.
+
 ## 6. The director and the event map
 
 The director is a rule table plus state, not a fifth character. In the markdown pilot the mentor or a single agent applies the rules by hand. Characters never decide on their own to speak.

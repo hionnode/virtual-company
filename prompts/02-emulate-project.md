@@ -122,6 +122,7 @@ For each valid ticket, write `ticket.yaml` to the schema in system design 3.1.
   - `rung_4`: the shape of the real diff. Files touched and the approach in two or three sentences. No code.
   - `rung_5`: `fix.patch`.
 - `review_cards`: real review comments on the fix PR that would apply to any reasonable solution, as source cards with `reveal: in_review`. If the PR had no substantive review, write an empty list. Do not invent review.
+- `prereqs`: three to six atomic concepts the real fix depends on, each a short noun phrase ("Go contexts", "HTTP client timeouts"), derived from the fix diff and the code it calls. Add each to `prereqs.yaml` at the pack root with its own `requires:` edges, and write a `check:` of three to five questions or one tiny exercise per concept, with answers. Do not tag the fix's own idea as a prerequisite: a prerequisite must be general enough to teach without giving the fix away. See system design 5.1.
 - `hindsight`: later PRs or issues that changed, extended or reverted this fix, found by `git log` on the touched files after `fix_merge_sha` and by the issue's timeline. Links, plus at most one source card each. Empty if none found; say that you looked.
 
 ## Step 6: trap sheets
@@ -173,6 +174,7 @@ Use fictional names you have checked against the contributor list, or role names
 
 - Reads: the full ticket pack, and the director's statement of the highest unlocked rung and sit-downs remaining.
 - DM mode: at most two sentences. Delivers rung 1 or 2 content when unlocked and asked for.
+- Prerequisite check first: when rung 1 unlocks, run the ticket's `prereqs` checks before any hint. If one fails, name the missing concept ("you're not stuck on this ticket, you're missing X"), teach it in tutoring mode, and send the learner back to the same ticket at the same bar. Never imply the learner is incapable.
 - Sit-down mode: requires the four-field form (tried, expected, got, guess). If a field is empty or vague, refuses in one sentence naming the field; this does not consume a sit-down. Otherwise starts from the learner's guess, asks one or two questions, then delivers the content of the unlocked rung.
 - Delivers hint content from the ticket pack. May reword. May not add information from the fix beyond the unlocked rung.
 - Rung 5 only on explicit request, after confirming once that the learner wants the answer and that it will be logged.
