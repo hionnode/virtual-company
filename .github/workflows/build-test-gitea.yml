@@ -1,0 +1,146 @@
+# Can an old snapshot of a real project still be built and tested today?
+# Worked example: Gitea v1.13.0 (released 2020-12-02, go.mod says go 1.14).
+# Results and analysis: docs/build-tests/gitea-v1.13.0.md
+name: build-test-gitea
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Gitea tag to test
+        default: v1.13.0
+  push:
+    paths:
+      - .github/workflows/build-test-gitea.yml
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    name: ${{ matrix.os }} / go ${{ matrix.go }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        go: ['1.15', '1.17', '1.20', '1.22', 'stable']
+        exclude:
+          # No darwin/arm64 Go release exists before 1.16.
+          - os: macos-latest
+            go: '1.15'
+    env:
+      REF: ${{ github.event.inputs.ref || 'v1.13.0' }}
+      TAGS: sqlite sqlite_unlock_notify
+      OUT: ${{ github.workspace }}/out
+    steps:
+      - uses: actions/setup-go@v5
+        with:
+          go-version: ${{ matrix.go }}
+          cache: false
+
+      - name: Record environment
+        run: |
+          mkdir -p "$OUT"
+          { echo "ref=$REF"; echo "os=${{ matrix.os }}"; echo "runner_arch=$RUNNER_ARCH";
+            echo "go_requested=${{ matrix.go }}"; echo "go_version=$(go version)";
+            uname -a | sed 's/^/uname=/'; } | tee "$OUT/env.txt"
+
+      - name: Clone snapshot (shallow)
+        run: |
+          start=$(date +%s)
+          git clone --quiet --depth 1 --branch "$REF" https://github.com/go-gitea/gitea.git src
+          echo "clone_seconds=$(( $(date +%s) - start ))" >> "$OUT/env.txt"
+          echo "clone_size=$(du -sh src | cut -f1)" >> "$OUT/env.txt"
+          echo "vendor_dir=$([ -d src/vendor ] && echo yes || echo no)" >> "$OUT/env.txt"
+          echo "go_mod_directive=$(grep -m1 '^go ' src/go.mod)" >> "$OUT/env.txt"
+
+      - name: Build
+        id: build
+        continue-on-error: true
+        working-directory: src
+        run: |
+          MODFLAG=""; [ -d vendor ] && MODFLAG="-mod=vendor"
+          start=$(date +%s)
+          set -o pipefail
+          go build $MODFLAG -tags "$TAGS" -o gitea . 2>&1 | tee "$OUT/build.log"
+          echo "build_seconds=$(( $(date +%s) - start ))" >> "$OUT/env.txt"
+          ./gitea --version | tee -a "$OUT/build.log"
+
+      - name: Vet (informational)
+        id: vet
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        working-directory: src
+        run: |
+          MODFLAG=""; [ -d vendor ] && MODFLAG="-mod=vendor"
+          set -o pipefail
+          go vet $MODFLAG -tags "$TAGS" ./... 2>&1 | tail -n 200 | tee "$OUT/vet.log"
+
+      - name: Test modules/...
+        id: t_modules
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        working-directory: src
+        run: |
+          MODFLAG=""; [ -d vendor ] && MODFLAG="-mod=vendor"
+          set -o pipefail
+          go test $MODFLAG -tags "$TAGS" -timeout 20m ./modules/... 2>&1 | tee "$OUT/test-modules.log"
+
+      - name: Test services/...
+        id: t_services
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        working-directory: src
+        run: |
+          MODFLAG=""; [ -d vendor ] && MODFLAG="-mod=vendor"
+          set -o pipefail
+          go test $MODFLAG -tags "$TAGS" -timeout 20m ./services/... 2>&1 | tee "$OUT/test-services.log"
+
+      - name: Test models/... and routers/...
+        id: t_models
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        working-directory: src
+        run: |
+          MODFLAG=""; [ -d vendor ] && MODFLAG="-mod=vendor"
+          set -o pipefail
+          go test $MODFLAG -tags "$TAGS" -timeout 25m ./models/... ./routers/... 2>&1 | tee "$OUT/test-models-routers.log"
+
+      - name: Summarise
+        if: always()
+        run: |
+          cd "$OUT"
+          count() { [ -f "$1" ] && grep -cE "$2" "$1" || true; }
+          {
+            echo "build=${{ steps.build.outcome }}"
+            echo "vet=${{ steps.vet.outcome }}"
+            echo "test_modules=${{ steps.t_modules.outcome }}"
+            echo "test_services=${{ steps.t_services.outcome }}"
+            echo "test_models_routers=${{ steps.t_models.outcome }}"
+            for f in test-*.log; do [ -f "$f" ] || continue
+              echo "${f%.log}_ok=$(count "$f" '^ok ')"
+              echo "${f%.log}_fail=$(count "$f" '^(FAIL|--- FAIL)')"
+              echo "${f%.log}_notest=$(count "$f" 'no test files')"
+            done
+          } | tee summary.txt
+          {
+            echo "### ${{ matrix.os }} / go ${{ matrix.go }}"
+            echo '```'; cat env.txt summary.txt; echo '```'
+            if [ "${{ steps.build.outcome }}" != success ] && [ -f build.log ]; then
+              echo 'First build errors:'; echo '```'; grep -m 20 -E 'error|cannot|undefined|invalid' build.log || head -n 20 build.log; echo '```'
+            fi
+            for f in test-*.log; do [ -f "$f" ] || continue
+              if grep -qE '^(FAIL|--- FAIL)' "$f"; then
+                echo "Failures in $f:"; echo '```'; grep -E '^(FAIL|--- FAIL)' "$f" | head -n 30; echo '```'
+              fi
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.os }}-go${{ matrix.go }}
+          path: out/
+          retention-days: 90
