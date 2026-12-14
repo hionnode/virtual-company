@@ -1,0 +1,26 @@
+?   	code.gitea.io/gitea/services/comments	[no test files]
+?   	code.gitea.io/gitea/services/externalaccount	[no test files]
+# code.gitea.io/gitea/services/gitdiff.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1465934491/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 46531, found 207 undefined symbols starting at index 279
+ok  	code.gitea.io/gitea/services/gitdiff	0.780s
+# code.gitea.io/gitea/services/mailer.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3310693698/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 47529, found 207 undefined symbols starting at index 276
+# code.gitea.io/gitea/services/issue.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2226449738/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 55947, found 209 undefined symbols starting at index 327
+ok  	code.gitea.io/gitea/services/issue	0.539s
+ok  	code.gitea.io/gitea/services/mailer	0.464s
+# code.gitea.io/gitea/services/mirror.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-470345590/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 56162, found 209 undefined symbols starting at index 327
+# code.gitea.io/gitea/services/release.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-4210733871/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 55962, found 209 undefined symbols starting at index 327
+ok  	code.gitea.io/gitea/services/mirror	1.275s
+# code.gitea.io/gitea/services/pull.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1226868065/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 56058, found 209 undefined symbols starting at index 327
+ok  	code.gitea.io/gitea/services/pull	0.468s
+# code.gitea.io/gitea/services/repository.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1170685328/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 56283, found 209 undefined symbols starting at index 332
+# code.gitea.io/gitea/services/wiki.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-745259083/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45703, found 207 undefined symbols starting at index 276
+ok  	code.gitea.io/gitea/services/release	13.044s
+ok  	code.gitea.io/gitea/services/repository	1.555s
+ok  	code.gitea.io/gitea/services/wiki	2.643s

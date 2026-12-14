@@ -1,0 +1,3 @@
+# code.gitea.io/gitea
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3883769169/go.o' has malformed LC_DYSYMTAB, expected 119 undefined symbols to start at index 86969, found 212 undefined symbols starting at index 358
+Gitea version development built with go1.17.13

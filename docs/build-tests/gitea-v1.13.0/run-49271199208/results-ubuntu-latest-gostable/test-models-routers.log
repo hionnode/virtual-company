@@ -1,0 +1,630 @@
+[36m2026/12/14 11:05:10 [0m[32m...s/setting/setting.go:504:[32mNewContext()[0m [1;33m[W][0m Custom config '[1m/tmp/go-build4162294792/b575/custom/conf/app.ini[0m' not found, ignore this if you're running first time
+[36m2026/12/14 11:05:10 [0m[32m...dules/setting/git.go:91:[32mnewGit()[0m [1;32m[I][0m Git Version: [1m2.56.1[0m, Wire Protocol [1mVersion 2[0m Enabled
+[36m2026/12/14 11:05:10 [0m[32m...s/storage/storage.go:151:[32minitAttachments()[0m [1;32m[I][0m Initialising Attachment storage with type: [1m[0m
+[36m2026/12/14 11:05:10 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/go-build4162294792/b575/data/attachments[0m
+[36m2026/12/14 11:05:10 [0m[32m...s/storage/storage.go:145:[32minitAvatars()[0m [1;32m[I][0m Initialising Avatar storage with type: [1m[0m
+[36m2026/12/14 11:05:10 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/go-build4162294792/b575/data/avatars[0m
+[36m2026/12/14 11:05:10 [0m[32m...s/storage/storage.go:163:[32minitRepoAvatars()[0m [1;32m[I][0m Initialising Repository Avatar storage with type: [1m[0m
+[36m2026/12/14 11:05:10 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/go-build4162294792/b575/data/repo-avatars[0m
+[36m2026/12/14 11:05:10 [0m[32m...s/storage/storage.go:157:[32minitLFS()[0m [1;32m[I][0m Initialising LFS storage with type: [1m[0m
+[36m2026/12/14 11:05:10 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/go-build4162294792/b575/data/lfs[0m
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50e7e180 0x2e5b50e7e6c0 0x2e5b50e7ea50 0x2e5b50e7ed80 0x2e5b50e7eea0 0x2e5b50e7ef60][0m
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50e96810 0x2e5b50e968d0 0x2e5b50e96960 0x2e5b50e969c0 0x2e5b50e96b10 0x2e5b50e96bd0][0m
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m29[0m:[1muser29[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50ee44b0 0x2e5b50ee4510 0x2e5b50ee4660 0x2e5b50ee4750 0x2e5b50ee4870][0m
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m29[0m:[1muser29[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50ef8a20 0x2e5b50ef8a80][0m
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m29[0m:[1muser29[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m1[0m Units, [0m1[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m1[0m:[1mread[0m ]
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50eae720 0x2e5b50eae780 0x2e5b50eae7e0 0x2e5b50eae840 0x2e5b50eae8a0 0x2e5b50eae900][0m
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50eaf620 0x2e5b50eaf680 0x2e5b50eaf6e0 0x2e5b50eaf740 0x2e5b50eaf7a0 0x2e5b50eaf800][0m
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:10 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51702ea0 0x2e5b51702f00 0x2e5b51702f60 0x2e5b51702fc0 0x2e5b51703020 0x2e5b51703080][0m
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50dddda0 0x2e5b50ddde60 0x2e5b50e02000 0x2e5b50e02090 0x2e5b50e020f0 0x2e5b50e02240][0m
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50285890 0x2e5b502859e0 0x2e5b50285b30 0x2e5b50285da0 0x2e5b515b8030 0x2e5b515b8090][0m
+[36m2026/12/14 11:05:10 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b515b8480 0x2e5b515b84e0 0x2e5b515b8540 0x2e5b515b85a0 0x2e5b515b8600][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b4fe7a360 0x2e5b4fe7a4b0 0x2e5b4fe7a5a0 0x2e5b4fe7a660 0x2e5b4fe7a780 0x2e5b4fe7a870][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b513305d0 0x2e5b51330630 0x2e5b51330690 0x2e5b513306f0 0x2e5b51330750 0x2e5b513307b0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51584450 0x2e5b515844b0 0x2e5b51584510 0x2e5b51584570 0x2e5b515845d0 0x2e5b51584630][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51aba480 0x2e5b51aba4e0 0x2e5b51aba540 0x2e5b51aba5a0 0x2e5b51aba600 0x2e5b51aba660][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5105b950 0x2e5b5105b9b0 0x2e5b5105ba10 0x2e5b5105ba70 0x2e5b5105bad0 0x2e5b5105bb30][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5108e000 0x2e5b5108e060 0x2e5b5108e0c0 0x2e5b5108e120 0x2e5b5108e180 0x2e5b5108e1e0][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5108fa70 0x2e5b5108fad0 0x2e5b5108fb30 0x2e5b5108fb90 0x2e5b5108fbf0 0x2e5b5108fc50][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b510af5c0 0x2e5b510af620 0x2e5b510af680 0x2e5b510af6e0 0x2e5b510af740 0x2e5b510af7a0][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b514a9140 0x2e5b514a91a0 0x2e5b514a9200 0x2e5b514a9260 0x2e5b514a92c0 0x2e5b514a9320][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b514cbbc0 0x2e5b514cbc20 0x2e5b514cbc80 0x2e5b514cbce0 0x2e5b514cbd40 0x2e5b514cbda0][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b515b2030 0x2e5b515b2090 0x2e5b515b20f0 0x2e5b515b2150 0x2e5b515b21b0 0x2e5b515b2210][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b517edd70 0x2e5b517eddd0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m1[0m Units, [0m1[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m2[0m:[1mwrite[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51d583f0 0x2e5b51d58450][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51331740 0x2e5b513317a0 0x2e5b51331800 0x2e5b51331860 0x2e5b513318c0 0x2e5b51331920][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b4ff7ba70 0x2e5b4ff7bb00 0x2e5b4ff7bb90 0x2e5b4ff7bc50 0x2e5b4ff7bce0 0x2e5b4ff7bda0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50fe5ce0 0x2e5b50fe5d40 0x2e5b50fe5da0 0x2e5b50fe5e00 0x2e5b50fe5e60 0x2e5b50fe5ec0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m1[0m:[1muser1[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b517320f0 0x2e5b517322d0 0x2e5b517323c0 0x2e5b51732480 0x2e5b517324e0 0x2e5b51732540][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b514a95c0 0x2e5b514a9620 0x2e5b514a9680 0x2e5b514a96e0 0x2e5b514a9740 0x2e5b514a97a0][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51150180 0x2e5b511501e0 0x2e5b51150240 0x2e5b511502a0 0x2e5b51150300 0x2e5b51150360][0m
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51150f60 0x2e5b51150fc0 0x2e5b51151020 0x2e5b51151080 0x2e5b511510e0 0x2e5b51151140][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b511be090 0x2e5b511be0f0 0x2e5b511be150 0x2e5b511be1b0 0x2e5b511be210 0x2e5b511be270][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51208ff0 0x2e5b51209050 0x2e5b512090b0 0x2e5b51209110 0x2e5b51209170 0x2e5b512091d0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5122cba0 0x2e5b5122cc00 0x2e5b5122cc60 0x2e5b5122ccc0 0x2e5b5122cd20 0x2e5b5122cd80][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b511e7ad0 0x2e5b511e7b30 0x2e5b511e7b90 0x2e5b511e7bf0 0x2e5b511e7c50 0x2e5b511e7cb0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b4fe7b980 0x2e5b4fe7ba40 0x2e5b4fe7bb00 0x2e5b4fe7bbf0 0x2e5b4fe7bd10 0x2e5b4fe7bdd0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m11[0m:[1muser11[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50391860 0x2e5b50391ad0 0x2e5b50391d40 0x2e5b503ea120 0x2e5b503ea300 0x2e5b503ea4e0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m9[0m:[1muser9[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b503fb590 0x2e5b503fb620 0x2e5b503fb6b0 0x2e5b503fb740 0x2e5b503fb800 0x2e5b503fb8c0][0m
+[36m2026/12/14 11:05:11 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:11 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b516ad0b0 0x2e5b516ad110 0x2e5b516ad170 0x2e5b516ad1d0 0x2e5b516ad230 0x2e5b516ad290][0m
+[36m2026/12/14 11:05:12 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5131d2c0 0x2e5b5131d320 0x2e5b5131d380 0x2e5b5131d3e0 0x2e5b5131d440 0x2e5b5131d4a0][0m
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:12 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50ecbb00 0x2e5b50ecbbc0 0x2e5b50ecbc50 0x2e5b50ecbd70 0x2e5b50ecbe60 0x2e5b50ee4000][0m
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:12 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51a32c00 0x2e5b51a32c60 0x2e5b51a32cc0 0x2e5b51a32d20 0x2e5b51a32d80 0x2e5b51a32de0][0m
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m5[0m Units, [0m5[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m2[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m3[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m4[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	UnitMode[[36m5[0m:[1mUnitTypeWiki[0m]: [36m2[0m:[1mwrite[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m2[0m:[1mwrite[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m2[0m:[1mwrite[0m
+	UnitMode[[36m3[0m:[1mUnitTypePullRequests[0m]: [36m2[0m:[1mwrite[0m
+	UnitMode[[36m4[0m:[1mUnitTypeReleases[0m]: [36m2[0m:[1mwrite[0m ]
+[36m2026/12/14 11:05:12 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51f609c0 0x2e5b51f60a20 0x2e5b51f60a80 0x2e5b51f60ae0 0x2e5b51f60b40 0x2e5b51f60ba0][0m
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:12 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5103c480 0x2e5b5103c4e0 0x2e5b5103c540 0x2e5b5103c5a0 0x2e5b5103c600 0x2e5b5103c660][0m
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m6[0m RepoID: [36m3[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m7[0m RepoID: [36m3[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m8[0m RepoID: [36m3[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":true,"AllowMerge":true,"AllowRebase":false,"AllowRebaseMerge":true,"AllowSquash":false}[0m
+	Units[[0m3[0m]: ID: [36m9[0m RepoID: [36m3[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m10[0m RepoID: [36m3[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m77[0m RepoID: [36m3[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:12 [0m[32mmodels/org.go:341:[32misOrganizationOwner()[0m [1;31m[E][0m Organization does not have owner team: [1m2[0m
+[36m2026/12/14 11:05:12 [0m[32mmodels/org.go:341:[32misOrganizationOwner()[0m [1;31m[E][0m Organization does not have owner team: [1m2[0m
+[36m2026/12/14 11:05:12 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51570ba0 0x2e5b51570c00 0x2e5b51570c60 0x2e5b51570cc0 0x2e5b51570d20 0x2e5b51570d80][0m
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:12 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:13 [0m[32m...odels/user_avatar.go:60:[32mgenerateRandomAvatar()[0m [1;32m[I][0m New random avatar created: [1m30[0m
+[36m2026/12/14 11:05:13 [0m[32mmodels/org.go:341:[32misOrganizationOwner()[0m [1;31m[E][0m Organization does not have owner team: [1m9223372036854775807[0m
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51b41890 0x2e5b51b418f0 0x2e5b51b41950 0x2e5b51b419b0 0x2e5b51b41a10 0x2e5b51b41a70][0m
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:13 [0m[32m...odels/user_avatar.go:60:[32mgenerateRandomAvatar()[0m [1;32m[I][0m New random avatar created: [1m31[0m
+[36m2026/12/14 11:05:13 [0m[32m...odels/user_avatar.go:60:[32mgenerateRandomAvatar()[0m [1;32m[I][0m New random avatar created: [1m32[0m
+[36m2026/12/14 11:05:13 [0m[32m...odels/user_avatar.go:60:[32mgenerateRandomAvatar()[0m [1;32m[I][0m New random avatar created: [1m33[0m
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51586930 0x2e5b51586990 0x2e5b515869f0 0x2e5b51586a50 0x2e5b51586ab0][0m
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50e04180 0x2e5b50e041e0 0x2e5b50e04240 0x2e5b50e042a0 0x2e5b50e04300][0m
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m1[0m:[1muser1[0m in [36m4[0m:[1muser5[0m/[1mrepo4[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m19[0m RepoID: [36m4[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m20[0m RepoID: [36m4[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m21[0m RepoID: [36m4[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":false,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m17[0m RepoID: [36m4[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m18[0m RepoID: [36m4[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50ef8a20 0x2e5b50ef8a80 0x2e5b50ef8bd0 0x2e5b50ef8c90 0x2e5b50ef8d20][0m
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m2[0m:[1muser2[0m/[1mrepo2[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m24[0m RepoID: [36m2[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m69[0m RepoID: [36m2[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m22[0m RepoID: [36m2[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m3[0m]: ID: [36m23[0m RepoID: [36m2[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m76[0m RepoID: [36m2[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m2[0m:[1muser2[0m/[1mrepo2[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m24[0m RepoID: [36m2[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m69[0m RepoID: [36m2[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m22[0m RepoID: [36m2[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m3[0m]: ID: [36m23[0m RepoID: [36m2[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m76[0m RepoID: [36m2[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m2[0m:[1muser2[0m/[1mrepo2[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m24[0m RepoID: [36m2[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m69[0m RepoID: [36m2[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m22[0m RepoID: [36m2[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m3[0m]: ID: [36m23[0m RepoID: [36m2[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m76[0m RepoID: [36m2[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m2[0m:[1muser2[0m/[1mrepo2[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m24[0m RepoID: [36m2[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m69[0m RepoID: [36m2[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m22[0m RepoID: [36m2[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m3[0m]: ID: [36m23[0m RepoID: [36m2[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m76[0m RepoID: [36m2[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m1[0m:[1muser1[0m in [36m2[0m:[1muser2[0m/[1mrepo2[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m5[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m24[0m RepoID: [36m2[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m69[0m RepoID: [36m2[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m22[0m RepoID: [36m2[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m3[0m]: ID: [36m23[0m RepoID: [36m2[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m76[0m RepoID: [36m2[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50c33c20 0x2e5b50c33ce0][0m
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m32[0m:[1muser3[0m/[1mrepo21[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m2[0m Units, [0m2[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m25[0m RepoID: [36m32[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m26[0m RepoID: [36m32[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m1[0m:[1mread[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m1[0m:[1mread[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m32[0m:[1muser3[0m/[1mrepo21[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m2[0m Units, [0m2[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m26[0m RepoID: [36m32[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	Units[[0m1[0m]: ID: [36m25[0m RepoID: [36m32[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m2[0m:[1mwrite[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m2[0m:[1mwrite[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m32[0m:[1muser3[0m/[1mrepo21[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m2[0m Units, [0m2[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m25[0m RepoID: [36m32[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m26[0m RepoID: [36m32[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m1[0m:[1mread[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m1[0m:[1mread[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m32[0m:[1muser3[0m/[1mrepo21[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m2[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m25[0m RepoID: [36m32[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m26[0m RepoID: [36m32[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m15[0m:[1muser15[0m in [36m32[0m:[1muser3[0m/[1mrepo21[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m2[0m Units, [0m2[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m25[0m RepoID: [36m32[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m26[0m RepoID: [36m32[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m1[0m:[1mread[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m2[0m:[1mwrite[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m1[0m:[1muser1[0m in [36m32[0m:[1muser3[0m/[1mrepo21[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m2[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m25[0m RepoID: [36m32[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m26[0m RepoID: [36m32[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m ]
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50e45620 0x2e5b50e45770][0m
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m2[0m Units, [0m2[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m2[0m:[1mwrite[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m2[0m:[1mwrite[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m5[0m:[1muser5[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m2[0m Units, [0m2[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m1[0m:[1mread[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m1[0m:[1mread[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m15[0m:[1muser15[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m2[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m15[0m:[1muser15[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m2[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m2[0m:[1muser2[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m2[0m:[1mwrite[0m, [0m1[0m Units, [0m1[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m
+	UnitMode[[36m2[0m:[1mUnitTypeIssues[0m]: [36m2[0m:[1mwrite[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m20[0m:[1muser20[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m1[0m Units, [0m1[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	UnitMode[[36m1[0m:[1mUnitTypeCode[0m]: [36m1[0m:[1mread[0m ]
+[36m2026/12/14 11:05:13 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m1[0m:[1muser1[0m in [36m24[0m:[1muser17[0m/[1mbig_test_private_4[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m2[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m27[0m RepoID: [36m24[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m28[0m RepoID: [36m24[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":false,"AllowOnlyContributorsToTrackTime":false,"EnableDependencies":false}[0m ]
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[][0m
+[36m2026/12/14 11:05:13 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b50d40270 0x2e5b50d402d0 0x2e5b50d40330 0x2e5b50d40390 0x2e5b50d403f0 0x2e5b50d40450][0m
+[36m2026/12/14 11:05:14 [0m[32mmodels/repo.go:1542:[32mupdateRepository()[0m [1;31m[E][0m Failed to update size for repository: [1mupdateSize: lstat /tmp/repos615986603/user11/repo9.git: no such file or directory[0m
+[36m2026/12/14 11:05:14 [0m[32m...odels/repo_avatar.go:172:[32mDeleteAvatar()[0m [1;36m[T][0m DeleteAvatar[[1m10[0m]: [1m10-efb6717429bd1946b5c5f7a3966c90cd[0m
+[36m2026/12/14 11:05:14 [0m[32mmodels/repo.go:2314:[32mDoctorUserStarNum()[0m [1;34m[D][0m recalculate Stars number for all user finished
+[36m2026/12/14 11:05:14 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b5189b860 0x2e5b5189b8c0 0x2e5b5189b920 0x2e5b5189b980 0x2e5b5189b9e0 0x2e5b5189ba40][0m
+[36m2026/12/14 11:05:14 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m1[0m:[1muser1[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m4[0m:[1mowner[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:14 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:14 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m11[0m:[1muser11[0m in [36m1[0m:[1muser2[0m/[1mrepo1[0m:
+	Permissions: AccessMode: [36m1[0m:[1mread[0m, [0m6[0m Units, [0m0[0m UnitsMode(s): [ 
+	Units[[0m0[0m]: ID: [36m3[0m RepoID: [36m1[0m Type: [36m1[0m:[1mUnitTypeCode[0m Config: [1m{}[0m
+	Units[[0m1[0m]: ID: [36m4[0m RepoID: [36m1[0m Type: [36m2[0m:[1mUnitTypeIssues[0m Config: [1m{"EnableTimetracker":true,"AllowOnlyContributorsToTrackTime":true,"EnableDependencies":false}[0m
+	Units[[0m2[0m]: ID: [36m5[0m RepoID: [36m1[0m Type: [36m3[0m:[1mUnitTypePullRequests[0m Config: [1m{"IgnoreWhitespaceConflicts":false,"AllowMerge":true,"AllowRebase":true,"AllowRebaseMerge":true,"AllowSquash":true}[0m
+	Units[[0m3[0m]: ID: [36m1[0m RepoID: [36m1[0m Type: [36m4[0m:[1mUnitTypeReleases[0m Config: [1m{}[0m
+	Units[[0m4[0m]: ID: [36m2[0m RepoID: [36m1[0m Type: [36m5[0m:[1mUnitTypeWiki[0m Config: [1m{}[0m
+	Units[[0m5[0m]: ID: [36m75[0m RepoID: [36m1[0m Type: [36m8[0m:[1mUnitTypeProjects[0m Config: [1m{}[0m ]
+[36m2026/12/14 11:05:14 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51ddd920 0x2e5b51ddd980 0x2e5b51ddd9e0 0x2e5b51ddda40 0x2e5b51dddaa0 0x2e5b51dddb00][0m
+--- FAIL: Test_SSHParsePublicKey (0.03s)
+    --- FAIL: Test_SSHParsePublicKey/dsa-1024 (0.00s)
+        --- FAIL: Test_SSHParsePublicKey/dsa-1024/SSHKeygen (0.00s)
+            ssh_key_test.go:49: 
+                	Error Trace:	ssh_key_test.go:49
+                	Error:      	%v
+                	Test:       	Test_SSHParsePublicKey/dsa-1024/SSHKeygen
+                	Messages:   	fail to parse public key: exec(2:SSHKeyGenParsePublicKey) failed: exit status 255(<nil>) stdout:  stderr: /tmp/gitea_keytest1144730884 is not a public key file.
+                	            	 - /tmp/gitea_keytest1144730884 is not a public key file.
+            ssh_key_test.go:52: 
+                	Error Trace:	ssh_key_test.go:52
+                	Error:      	Not equal: 
+                	            	expected: "dsa"
+                	            	actual  : ""
+                	            	
+                	            	Diff:
+                	            	--- Expected
+                	            	+++ Actual
+                	            	@@ -1 +1 @@
+                	            	-dsa
+                	            	+
+                	Test:       	Test_SSHParsePublicKey/dsa-1024/SSHKeygen
+            ssh_key_test.go:53: 
+                	Error Trace:	ssh_key_test.go:53
+                	Error:      	Not equal: 
+                	            	expected: 1024
+                	            	actual  : 0
+                	Test:       	Test_SSHParsePublicKey/dsa-1024/SSHKeygen
+--- FAIL: Test_calcFingerprint (0.06s)
+    --- FAIL: Test_calcFingerprint/dsa-1024 (0.01s)
+        --- FAIL: Test_calcFingerprint/dsa-1024/SSHKeygen (0.01s)
+            ssh_key_test.go:173: 
+                	Error Trace:	ssh_key_test.go:173
+                	Error:      	Received unexpected error:
+                	            	Unable to verify key content [result: /tmp/gitea_keytest1582600245 is not a public key file.
+                	            	]
+                	Test:       	Test_calcFingerprint/dsa-1024/SSHKeygen
+            ssh_key_test.go:174: 
+                	Error Trace:	ssh_key_test.go:174
+                	Error:      	Not equal: 
+                	            	expected: "SHA256:fSIHQlpKMDsGPVAXI8BPYfRp+e2sfvSt1sMrPsFiXrc"
+                	            	actual  : ""
+                	            	
+                	            	Diff:
+                	            	--- Expected
+                	            	+++ Actual
+                	            	@@ -1 +1 @@
+                	            	-SHA256:fSIHQlpKMDsGPVAXI8BPYfRp+e2sfvSt1sMrPsFiXrc
+                	            	+
+                	Test:       	Test_calcFingerprint/dsa-1024/SSHKeygen
+--- FAIL: TestGetUserHeatmapDataByUser (0.01s)
+    user_heatmap_test.go:44: 
+        	Error Trace:	user_heatmap_test.go:44
+        	Error:      	Not equal: 
+        	            	expected: 1
+        	            	actual  : 0
+        	Test:       	TestGetUserHeatmapDataByUser
+        	Messages:   	invalid action count: did the test data became too old?
+    user_heatmap_test.go:45: 
+        	Error Trace:	user_heatmap_test.go:45
+        	Error:      	Not equal: 
+        	            	expected: 1
+        	            	actual  : 0
+        	Test:       	TestGetUserHeatmapDataByUser
+    user_heatmap_test.go:50: 
+        	Error Trace:	user_heatmap_test.go:50
+        	Error:      	Not equal: 
+        	            	expected: "[{\"timestamp\":1603152000,\"contributions\":1}]"
+        	            	actual  : "[]"
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -1 +1 @@
+        	            	-[{"timestamp":1603152000,"contributions":1}]
+        	            	+[]
+        	Test:       	TestGetUserHeatmapDataByUser
+[36m2026/12/14 11:05:14 [0m[32m...odels/user_openid.go:111:[32mGetUserByOpenID()[0m [1;36m[T][0m Normalized OpenID URI: https://unknown/
+[36m2026/12/14 11:05:14 [0m[32m...odels/user_openid.go:111:[32mGetUserByOpenID()[0m [1;36m[T][0m Normalized OpenID URI: https://user1.domain1.tld/
+[36m2026/12/14 11:05:14 [0m[32m...odels/user_openid.go:111:[32mGetUserByOpenID()[0m [1;36m[T][0m Normalized OpenID URI: https://domain1.tld/user2/
+[36m2026/12/14 11:05:14 [0m[32mmodels/repo.go:463:[32mgetUnits()[0m [1;36m[T][0m repo.Units: [1m[0x2e5b51d97140 0x2e5b51d971a0 0x2e5b51d97200 0x2e5b51d97260 0x2e5b51d972c0 0x2e5b51d97320][0m
+[36m2026/12/14 11:05:14 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:14 [0m[32m...s/repo_permission.go:154:[32mfunc1()[0m [1;36m[T][0m Permission Loaded for [36m4[0m:[1muser4[0m in [36m3[0m:[1muser3[0m/[1mrepo3[0m:
+	Permissions: AccessMode: [36m0[0m:[1mnone[0m, [0m0[0m Units, [0m0[0m UnitsMode(s): [  ]
+[36m2026/12/14 11:05:31 [0m[32mmodels/userlist.go:48:[32mloadOrganizationOwners()[0m [1;31m[E][0m Organization does not have owner team: [1m25[0m
+FAIL
+FAIL	code.gitea.io/gitea/models	21.683s
+?   	code.gitea.io/gitea/models/migrations	[no test files]
+?   	code.gitea.io/gitea/routers	[no test files]
+ok  	code.gitea.io/gitea/routers/admin	0.373s
+?   	code.gitea.io/gitea/routers/api/v1	[no test files]
+?   	code.gitea.io/gitea/routers/api/v1/admin	[no test files]
+ok  	code.gitea.io/gitea/routers/api/v1/misc	0.125s
+?   	code.gitea.io/gitea/routers/api/v1/notify	[no test files]
+?   	code.gitea.io/gitea/routers/api/v1/org	[no test files]
+ok  	code.gitea.io/gitea/routers/api/v1/repo	0.366s
+?   	code.gitea.io/gitea/routers/api/v1/settings	[no test files]
+?   	code.gitea.io/gitea/routers/api/v1/swagger	[no test files]
+?   	code.gitea.io/gitea/routers/api/v1/user	[no test files]
+?   	code.gitea.io/gitea/routers/api/v1/utils	[no test files]
+?   	code.gitea.io/gitea/routers/dev	[no test files]
+?   	code.gitea.io/gitea/routers/events	[no test files]
+?   	code.gitea.io/gitea/routers/org	[no test files]
+?   	code.gitea.io/gitea/routers/private	[no test files]
+ok  	code.gitea.io/gitea/routers/repo	3.880s
+?   	code.gitea.io/gitea/routers/routes	[no test files]
+ok  	code.gitea.io/gitea/routers/user	0.221s
+ok  	code.gitea.io/gitea/routers/user/setting	2.016s
+ok  	code.gitea.io/gitea/routers/utils	0.041s
+FAIL

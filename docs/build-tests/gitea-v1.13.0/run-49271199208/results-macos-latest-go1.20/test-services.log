@@ -1,0 +1,26 @@
+?   	code.gitea.io/gitea/services/comments	[no test files]
+?   	code.gitea.io/gitea/services/externalaccount	[no test files]
+# code.gitea.io/gitea/services/gitdiff.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+# code.gitea.io/gitea/services/mailer.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+# code.gitea.io/gitea/services/mirror.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+# code.gitea.io/gitea/services/issue.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+ok  	code.gitea.io/gitea/services/gitdiff	0.491s
+# code.gitea.io/gitea/services/pull.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+ok  	code.gitea.io/gitea/services/issue	0.390s
+ok  	code.gitea.io/gitea/services/mailer	0.335s
+ok  	code.gitea.io/gitea/services/mirror	0.834s
+ok  	code.gitea.io/gitea/services/pull	0.410s
+# code.gitea.io/gitea/services/wiki.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+# code.gitea.io/gitea/services/release.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+# code.gitea.io/gitea/services/repository.test
+ld: warning: -ld_classic is deprecated and will be removed in a future release
+ok  	code.gitea.io/gitea/services/release	12.578s
+ok  	code.gitea.io/gitea/services/repository	0.800s
+ok  	code.gitea.io/gitea/services/wiki	1.755s

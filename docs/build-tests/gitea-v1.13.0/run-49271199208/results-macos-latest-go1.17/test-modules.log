@@ -1,0 +1,204 @@
+# code.gitea.io/gitea/modules/avatar.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2276385367/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 18627, found 204 undefined symbols starting at index 258
+# code.gitea.io/gitea/modules/auth.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3345436831/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 44778, found 207 undefined symbols starting at index 276
+?   	code.gitea.io/gitea/modules/analyze	[no test files]
+ok  	code.gitea.io/gitea/modules/auth	0.066s
+?   	code.gitea.io/gitea/modules/auth/ldap	[no test files]
+?   	code.gitea.io/gitea/modules/auth/oauth2	[no test files]
+ok  	code.gitea.io/gitea/modules/auth/openid	1.022s
+?   	code.gitea.io/gitea/modules/auth/pam	[no test files]
+?   	code.gitea.io/gitea/modules/auth/sso	[no test files]
+ok  	code.gitea.io/gitea/modules/avatar	0.068s
+# code.gitea.io/gitea/modules/base.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-268316665/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 18563, found 204 undefined symbols starting at index 245
+ok  	code.gitea.io/gitea/modules/base	0.049s
+?   	code.gitea.io/gitea/modules/cache	[no test files]
+# code.gitea.io/gitea/modules/charset.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3292149319/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 19106, found 204 undefined symbols starting at index 244
+ok  	code.gitea.io/gitea/modules/charset	0.063s
+# code.gitea.io/gitea/modules/context.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-636199719/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45059, found 207 undefined symbols starting at index 276
+# code.gitea.io/gitea/modules/convert.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1884365702/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45669, found 207 undefined symbols starting at index 276
+ok  	code.gitea.io/gitea/modules/context	0.090s
+ok  	code.gitea.io/gitea/modules/convert	0.720s
+?   	code.gitea.io/gitea/modules/cron	[no test files]
+ok  	code.gitea.io/gitea/modules/emoji	0.012s
+# code.gitea.io/gitea/modules/gitgraph.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1758461962/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 17748, found 204 undefined symbols starting at index 236
+# code.gitea.io/gitea/modules/eventsource.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3470035362/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 44502, found 205 undefined symbols starting at index 276
+ok  	code.gitea.io/gitea/modules/eventsource	0.088s
+ok  	code.gitea.io/gitea/modules/generate	0.017s
+--- FAIL: TestGetLatestCommitTime (0.01s)
+    repo_test.go:17: 
+        	Error Trace:	repo_test.go:17
+        	Error:      	Received unexpected error:
+        	            	parsing time "" as "Mon Jan _2 15:04:05 2006 -0700": cannot parse "" as "Mon"
+        	Test:       	TestGetLatestCommitTime
+    repo_test.go:26: 
+        	Error Trace:	repo_test.go:26
+        	Error:      	Should be true
+        	Test:       	TestGetLatestCommitTime
+        	Messages:   	{0 0 0} not greater than {0 63644316729 1374392929008}
+FAIL
+FAIL	code.gitea.io/gitea/modules/git	1.227s
+?   	code.gitea.io/gitea/modules/git/pipeline	[no test files]
+ok  	code.gitea.io/gitea/modules/gitgraph	0.061s
+?   	code.gitea.io/gitea/modules/graceful	[no test files]
+?   	code.gitea.io/gitea/modules/hcaptcha	[no test files]
+?   	code.gitea.io/gitea/modules/highlight	[no test files]
+?   	code.gitea.io/gitea/modules/httplib	[no test files]
+# code.gitea.io/gitea/modules/indexer/issues.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2850422071/go.o' has malformed LC_DYSYMTAB, expected 118 undefined symbols to start at index 61540, found 210 undefined symbols starting at index 326
+# code.gitea.io/gitea/modules/indexer/code.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2883034254/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 62287, found 209 undefined symbols starting at index 328
+# code.gitea.io/gitea/modules/indexer/stats.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2372359924/go.o' has malformed LC_DYSYMTAB, expected 116 undefined symbols to start at index 47447, found 208 undefined symbols starting at index 276
+ok  	code.gitea.io/gitea/modules/indexer/code	1.215s
+# code.gitea.io/gitea/modules/markup.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1322712823/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 26294, found 204 undefined symbols starting at index 243
+# code.gitea.io/gitea/modules/markup/csv.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3178627832/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 20130, found 204 undefined symbols starting at index 241
+ok  	code.gitea.io/gitea/modules/indexer/issues	5.835s
+ok  	code.gitea.io/gitea/modules/indexer/stats	5.503s
+?   	code.gitea.io/gitea/modules/lfs	[no test files]
+ok  	code.gitea.io/gitea/modules/log	0.268s
+ok  	code.gitea.io/gitea/modules/markup	0.255s
+?   	code.gitea.io/gitea/modules/markup/common	[no test files]
+ok  	code.gitea.io/gitea/modules/markup/csv	0.086s
+?   	code.gitea.io/gitea/modules/markup/external	[no test files]
+# code.gitea.io/gitea/modules/markup/markdown.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1980925740/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 26275, found 204 undefined symbols starting at index 243
+ok  	code.gitea.io/gitea/modules/markup/markdown	0.158s
+# code.gitea.io/gitea/modules/markup/mdstripper.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3416267918/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 20272, found 204 undefined symbols starting at index 241
+ok  	code.gitea.io/gitea/modules/markup/mdstripper	0.080s
+# code.gitea.io/gitea/modules/markup/orgmode.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1678794700/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 20821, found 204 undefined symbols starting at index 241
+ok  	code.gitea.io/gitea/modules/markup/orgmode	0.053s
+?   	code.gitea.io/gitea/modules/matchlist	[no test files]
+?   	code.gitea.io/gitea/modules/metrics	[no test files]
+# code.gitea.io/gitea/modules/notification/action.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1198442461/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45660, found 207 undefined symbols starting at index 276
+# code.gitea.io/gitea/modules/password.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3963848061/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45093, found 207 undefined symbols starting at index 276
+# code.gitea.io/gitea/modules/migrations.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-995818210/go.o' has malformed LC_DYSYMTAB, expected 118 undefined symbols to start at index 62700, found 210 undefined symbols starting at index 329
+# code.gitea.io/gitea/modules/references.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2245830111/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 20352, found 204 undefined symbols starting at index 241
+# code.gitea.io/gitea/modules/queue.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3852067302/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 25256, found 204 undefined symbols starting at index 241
+# code.gitea.io/gitea/modules/repofiles.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-3660846006/go.o' has malformed LC_DYSYMTAB, expected 117 undefined symbols to start at index 56386, found 209 undefined symbols starting at index 332
+# code.gitea.io/gitea/modules/repository.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1100315623/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45906, found 207 undefined symbols starting at index 276
+[36m2026/12/14 11:05:01 [0m[32m...s/storage/storage.go:151:[32minitAttachments()[0m [1;32m[I][0m Initialising Attachment storage with type: [1m[0m
+[36m2026/12/14 11:05:01 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3601796566/attachments[0m
+[36m2026/12/14 11:05:01 [0m[32m...s/storage/storage.go:145:[32minitAvatars()[0m [1;32m[I][0m Initialising Avatar storage with type: [1m[0m
+[36m2026/12/14 11:05:01 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3601796566/avatars[0m
+[36m2026/12/14 11:05:01 [0m[32m...s/storage/storage.go:163:[32minitRepoAvatars()[0m [1;32m[I][0m Initialising Repository Avatar storage with type: [1m[0m
+[36m2026/12/14 11:05:01 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3601796566/repo-avatars[0m
+[36m2026/12/14 11:05:01 [0m[32m...s/storage/storage.go:157:[32minitLFS()[0m [1;32m[I][0m Initialising LFS storage with type: [1m[0m
+[36m2026/12/14 11:05:01 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3601796566/lfs[0m
+--- FAIL: TestGitHubDownloadRepo (6.62s)
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:94
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709056000,
+        	            	+  ext: (int64) 63709027200,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:100
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709142400,
+        	            	+  ext: (int64) 63709113600,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:281: 
+        	Error Trace:	github_test.go:281
+        	Error:      	Not equal: 
+        	            	expected: []*base.PullRequest{(*base.PullRequest)(0x140011c03c0), (*base.PullRequest)(0x140011c05a0)}
+        	            	actual  : []*base.PullRequest{(*base.PullRequest)(0x140011c0000), (*base.PullRequest)(0x140011c01e0)}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -76,3 +76,3 @@
+        	            	    wall: (uint64) 0,
+        	            	-   ext: (int64) 63713734201,
+        	            	+   ext: (int64) 63877736780,
+        	            	    loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+FAIL
+FAIL	code.gitea.io/gitea/modules/migrations	7.096s
+?   	code.gitea.io/gitea/modules/migrations/base	[no test files]
+ok  	code.gitea.io/gitea/modules/nosql	0.009s
+?   	code.gitea.io/gitea/modules/notification	[no test files]
+ok  	code.gitea.io/gitea/modules/notification/action	0.530s
+?   	code.gitea.io/gitea/modules/notification/base	[no test files]
+?   	code.gitea.io/gitea/modules/notification/indexer	[no test files]
+?   	code.gitea.io/gitea/modules/notification/mail	[no test files]
+?   	code.gitea.io/gitea/modules/notification/ui	[no test files]
+?   	code.gitea.io/gitea/modules/notification/webhook	[no test files]
+?   	code.gitea.io/gitea/modules/options	[no test files]
+ok  	code.gitea.io/gitea/modules/password	0.098s
+?   	code.gitea.io/gitea/modules/pprof	[no test files]
+?   	code.gitea.io/gitea/modules/private	[no test files]
+ok  	code.gitea.io/gitea/modules/process	0.573s
+?   	code.gitea.io/gitea/modules/public	[no test files]
+ok  	code.gitea.io/gitea/modules/queue	1.521s
+?   	code.gitea.io/gitea/modules/recaptcha	[no test files]
+ok  	code.gitea.io/gitea/modules/references	0.060s
+# code.gitea.io/gitea/modules/setting.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1572029897/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 18609, found 204 undefined symbols starting at index 241
+ok  	code.gitea.io/gitea/modules/repofiles	4.791s
+ok  	code.gitea.io/gitea/modules/repository	0.731s
+ok  	code.gitea.io/gitea/modules/secret	0.012s
+?   	code.gitea.io/gitea/modules/session	[no test files]
+ok  	code.gitea.io/gitea/modules/setting	0.043s
+?   	code.gitea.io/gitea/modules/ssh	[no test files]
+?   	code.gitea.io/gitea/modules/storage	[no test files]
+?   	code.gitea.io/gitea/modules/structs	[no test files]
+?   	code.gitea.io/gitea/modules/svg	[no test files]
+ok  	code.gitea.io/gitea/modules/sync	0.012s
+?   	code.gitea.io/gitea/modules/task	[no test files]
+# code.gitea.io/gitea/modules/timeutil.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-1937344196/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 20674, found 204 undefined symbols starting at index 241
+# code.gitea.io/gitea/modules/templates.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2183681959/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 55024, found 207 undefined symbols starting at index 327
+ok  	code.gitea.io/gitea/modules/templates	0.095s
+?   	code.gitea.io/gitea/modules/test	[no test files]
+ok  	code.gitea.io/gitea/modules/timeutil	0.046s
+# code.gitea.io/gitea/modules/validation.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-744368577/go.o' has malformed LC_DYSYMTAB, expected 113 undefined symbols to start at index 20511, found 204 undefined symbols starting at index 241
+# code.gitea.io/gitea/modules/upload.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2055153349/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45063, found 207 undefined symbols starting at index 276
+ok  	code.gitea.io/gitea/modules/upload	0.081s
+ok  	code.gitea.io/gitea/modules/user	0.019s
+ok  	code.gitea.io/gitea/modules/util	0.009s
+ok  	code.gitea.io/gitea/modules/validation	0.039s
+# code.gitea.io/gitea/modules/webhook.test
+ld: warning: '/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-link-2825135214/go.o' has malformed LC_DYSYMTAB, expected 115 undefined symbols to start at index 45982, found 207 undefined symbols starting at index 276
+ok  	code.gitea.io/gitea/modules/webhook	0.491s
+FAIL

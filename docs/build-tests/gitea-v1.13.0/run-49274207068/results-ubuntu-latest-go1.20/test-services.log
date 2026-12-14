@@ -1,0 +1,22 @@
+# github.com/mattn/go-sqlite3
+sqlite3-binding.c: In function ‘sqlite3ShadowTableName’:
+sqlite3-binding.c:112233:9: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+112233 |   zTail = strrchr(zName, '_');
+       |         ^
+sqlite3-binding.c: In function ‘sqlite3SelectNew’:
+sqlite3-binding.c:129019:10: warning: function may return address of local variable [-Wreturn-local-addr]
+129019 |   return pNew;
+       |          ^~~~
+sqlite3-binding.c:128979:10: note: declared here
+128979 |   Select standin;
+       |          ^~~~~~~
+?   	code.gitea.io/gitea/services/comments	[no test files]
+?   	code.gitea.io/gitea/services/externalaccount	[no test files]
+ok  	code.gitea.io/gitea/services/gitdiff	0.263s
+ok  	code.gitea.io/gitea/services/issue	0.255s
+ok  	code.gitea.io/gitea/services/mailer	0.158s
+ok  	code.gitea.io/gitea/services/mirror	0.341s
+ok  	code.gitea.io/gitea/services/pull	0.237s
+ok  	code.gitea.io/gitea/services/release	12.247s
+ok  	code.gitea.io/gitea/services/repository	0.316s
+ok  	code.gitea.io/gitea/services/wiki	0.555s

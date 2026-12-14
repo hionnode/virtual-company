@@ -1,0 +1,10 @@
+?   	code.gitea.io/gitea/services/comments	[no test files]
+?   	code.gitea.io/gitea/services/externalaccount	[no test files]
+ok  	code.gitea.io/gitea/services/gitdiff	1.180s
+ok  	code.gitea.io/gitea/services/issue	0.903s
+ok  	code.gitea.io/gitea/services/mailer	0.751s
+ok  	code.gitea.io/gitea/services/mirror	1.547s
+ok  	code.gitea.io/gitea/services/pull	0.822s
+ok  	code.gitea.io/gitea/services/release	13.317s
+ok  	code.gitea.io/gitea/services/repository	1.690s
+ok  	code.gitea.io/gitea/services/wiki	3.612s

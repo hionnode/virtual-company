@@ -1,0 +1,14 @@
+build=success
+vet=success
+test_modules=failure
+test_services=success
+test_models_routers=failure
+test-models-routers_ok=7
+test-models-routers_fail=6
+test-models-routers_notest=15
+test-modules_ok=30
+test-modules_fail=13
+test-modules_notest=36
+test-services_ok=8
+test-services_fail=0
+test-services_notest=2

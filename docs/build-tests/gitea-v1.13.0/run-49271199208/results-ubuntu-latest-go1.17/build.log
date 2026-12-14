@@ -1,0 +1,13 @@
+# github.com/mattn/go-sqlite3
+sqlite3-binding.c: In function ‘sqlite3ShadowTableName’:
+sqlite3-binding.c:112233:9: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+112233 |   zTail = strrchr(zName, '_');
+       |         ^
+sqlite3-binding.c: In function ‘sqlite3SelectNew’:
+sqlite3-binding.c:129019:10: warning: function may return address of local variable [-Wreturn-local-addr]
+129019 |   return pNew;
+       |          ^~~~
+sqlite3-binding.c:128979:10: note: declared here
+128979 |   Select standin;
+       |          ^~~~~~~
+Gitea version development built with go1.17.13

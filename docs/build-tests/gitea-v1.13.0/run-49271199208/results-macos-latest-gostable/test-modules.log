@@ -1,0 +1,156 @@
+?   	code.gitea.io/gitea/modules/analyze	[no test files]
+ok  	code.gitea.io/gitea/modules/auth	0.061s
+?   	code.gitea.io/gitea/modules/auth/ldap	[no test files]
+?   	code.gitea.io/gitea/modules/auth/oauth2	[no test files]
+ok  	code.gitea.io/gitea/modules/auth/openid	1.024s
+?   	code.gitea.io/gitea/modules/auth/pam	[no test files]
+?   	code.gitea.io/gitea/modules/auth/sso	[no test files]
+ok  	code.gitea.io/gitea/modules/avatar	0.064s
+ok  	code.gitea.io/gitea/modules/base	0.029s
+?   	code.gitea.io/gitea/modules/cache	[no test files]
+ok  	code.gitea.io/gitea/modules/charset	0.033s
+ok  	code.gitea.io/gitea/modules/context	0.089s
+ok  	code.gitea.io/gitea/modules/convert	0.711s
+?   	code.gitea.io/gitea/modules/cron	[no test files]
+ok  	code.gitea.io/gitea/modules/emoji	0.020s
+ok  	code.gitea.io/gitea/modules/eventsource	0.069s
+ok  	code.gitea.io/gitea/modules/generate	0.028s
+--- FAIL: TestGetLatestCommitTime (0.01s)
+    repo_test.go:17: 
+        	Error Trace:	repo_test.go:17
+        	Error:      	Received unexpected error:
+        	            	parsing time "" as "Mon Jan _2 15:04:05 2006 -0700": cannot parse "" as "Mon"
+        	Test:       	TestGetLatestCommitTime
+    repo_test.go:26: 
+        	Error Trace:	repo_test.go:26
+        	Error:      	Should be true
+        	Test:       	TestGetLatestCommitTime
+        	Messages:   	{0 0 0} not greater than {0 63644316729 39025580322192}
+FAIL
+FAIL	code.gitea.io/gitea/modules/git	1.184s
+?   	code.gitea.io/gitea/modules/git/pipeline	[no test files]
+ok  	code.gitea.io/gitea/modules/gitgraph	0.037s
+?   	code.gitea.io/gitea/modules/graceful	[no test files]
+?   	code.gitea.io/gitea/modules/hcaptcha	[no test files]
+?   	code.gitea.io/gitea/modules/highlight	[no test files]
+?   	code.gitea.io/gitea/modules/httplib	[no test files]
+ok  	code.gitea.io/gitea/modules/indexer/code	0.851s
+ok  	code.gitea.io/gitea/modules/indexer/issues	5.571s
+ok  	code.gitea.io/gitea/modules/indexer/stats	5.410s
+?   	code.gitea.io/gitea/modules/lfs	[no test files]
+ok  	code.gitea.io/gitea/modules/log	0.274s
+ok  	code.gitea.io/gitea/modules/markup	0.201s
+?   	code.gitea.io/gitea/modules/markup/common	[no test files]
+ok  	code.gitea.io/gitea/modules/markup/csv	0.032s
+?   	code.gitea.io/gitea/modules/markup/external	[no test files]
+ok  	code.gitea.io/gitea/modules/markup/markdown	0.065s
+ok  	code.gitea.io/gitea/modules/markup/mdstripper	0.044s
+ok  	code.gitea.io/gitea/modules/markup/orgmode	0.067s
+?   	code.gitea.io/gitea/modules/matchlist	[no test files]
+?   	code.gitea.io/gitea/modules/metrics	[no test files]
+[36m2026/12/14 11:05:22 [0m[32m...s/storage/storage.go:151:[32minitAttachments()[0m [1;32m[I][0m Initialising Attachment storage with type: [1m[0m
+[36m2026/12/14 11:05:22 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3718155930/attachments[0m
+[36m2026/12/14 11:05:22 [0m[32m...s/storage/storage.go:145:[32minitAvatars()[0m [1;32m[I][0m Initialising Avatar storage with type: [1m[0m
+[36m2026/12/14 11:05:22 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3718155930/avatars[0m
+[36m2026/12/14 11:05:22 [0m[32m...s/storage/storage.go:163:[32minitRepoAvatars()[0m [1;32m[I][0m Initialising Repository Avatar storage with type: [1m[0m
+[36m2026/12/14 11:05:22 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3718155930/repo-avatars[0m
+[36m2026/12/14 11:05:22 [0m[32m...s/storage/storage.go:157:[32minitLFS()[0m [1;32m[I][0m Initialising LFS storage with type: [1m[0m
+[36m2026/12/14 11:05:22 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata3718155930/lfs[0m
+--- FAIL: TestGitHubDownloadRepo (670.28s)
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:94
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709056000,
+        	            	+  ext: (int64) 63709027200,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:100
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709142400,
+        	            	+  ext: (int64) 63709113600,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:244: 
+        	Error Trace:	github_test.go:244
+        	Error:      	Received unexpected error:
+        	            	GET https://api.github.com/repos/go-gitea/test_repo/issues/comments/553111966/reactions?page=2&per_page=100: 403 API rate limit exceeded for 13.105.117.140. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.) [rate limit was reset 0s ago]
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:245: 
+        	Error Trace:	github_test.go:245
+        	Error:      	Not equal: 
+        	            	expected: 2
+        	            	actual  : 0
+        	Test:       	TestGitHubDownloadRepo
+panic: runtime error: slice bounds out of range [:2] with capacity 0 [recovered, repanicked]
+
+goroutine 21 [running]:
+testing.tRunner.func1.2({0x1074abdd0, 0x395a6a4de7f8})
+	/Users/runner/hostedtoolcache/go/1.27.5/arm64/src/testing/testing.go:2125 +0x1a0
+testing.tRunner.func1()
+	/Users/runner/hostedtoolcache/go/1.27.5/arm64/src/testing/testing.go:2128 +0x2c8
+panic({0x1074abdd0?, 0x395a6a4de7f8?})
+	/Users/runner/hostedtoolcache/go/1.27.5/arm64/src/runtime/panic.go:859 +0x120
+code.gitea.io/gitea/modules/migrations.TestGitHubDownloadRepo(0x395a6b690908)
+	/Users/runner/work/virtual-company/virtual-company/src/modules/migrations/github_test.go:271 +0x2aec
+testing.tRunner(0x395a6b690908, 0x107555468)
+	/Users/runner/hostedtoolcache/go/1.27.5/arm64/src/testing/testing.go:2195 +0xc4
+created by testing.(*T).Run in goroutine 1
+	/Users/runner/hostedtoolcache/go/1.27.5/arm64/src/testing/testing.go:2260 +0x3b8
+FAIL	code.gitea.io/gitea/modules/migrations	670.613s
+?   	code.gitea.io/gitea/modules/migrations/base	[no test files]
+ok  	code.gitea.io/gitea/modules/nosql	0.016s
+?   	code.gitea.io/gitea/modules/notification	[no test files]
+ok  	code.gitea.io/gitea/modules/notification/action	0.372s
+?   	code.gitea.io/gitea/modules/notification/base	[no test files]
+?   	code.gitea.io/gitea/modules/notification/indexer	[no test files]
+?   	code.gitea.io/gitea/modules/notification/mail	[no test files]
+?   	code.gitea.io/gitea/modules/notification/ui	[no test files]
+?   	code.gitea.io/gitea/modules/notification/webhook	[no test files]
+?   	code.gitea.io/gitea/modules/options	[no test files]
+ok  	code.gitea.io/gitea/modules/password	0.067s
+?   	code.gitea.io/gitea/modules/pprof	[no test files]
+?   	code.gitea.io/gitea/modules/private	[no test files]
+ok  	code.gitea.io/gitea/modules/process	0.222s
+?   	code.gitea.io/gitea/modules/public	[no test files]
+ok  	code.gitea.io/gitea/modules/queue	1.482s
+?   	code.gitea.io/gitea/modules/recaptcha	[no test files]
+ok  	code.gitea.io/gitea/modules/references	0.032s
+ok  	code.gitea.io/gitea/modules/repofiles	3.034s
+ok  	code.gitea.io/gitea/modules/repository	0.503s
+ok  	code.gitea.io/gitea/modules/secret	0.015s
+?   	code.gitea.io/gitea/modules/session	[no test files]
+ok  	code.gitea.io/gitea/modules/setting	0.029s
+?   	code.gitea.io/gitea/modules/ssh	[no test files]
+?   	code.gitea.io/gitea/modules/storage	[no test files]
+?   	code.gitea.io/gitea/modules/structs	[no test files]
+?   	code.gitea.io/gitea/modules/svg	[no test files]
+ok  	code.gitea.io/gitea/modules/sync	0.010s
+?   	code.gitea.io/gitea/modules/task	[no test files]
+ok  	code.gitea.io/gitea/modules/templates	0.057s
+?   	code.gitea.io/gitea/modules/test	[no test files]
+ok  	code.gitea.io/gitea/modules/timeutil	0.047s
+ok  	code.gitea.io/gitea/modules/upload	0.053s
+ok  	code.gitea.io/gitea/modules/user	0.022s
+ok  	code.gitea.io/gitea/modules/util	0.010s
+ok  	code.gitea.io/gitea/modules/validation	0.045s
+ok  	code.gitea.io/gitea/modules/webhook	0.370s
+FAIL

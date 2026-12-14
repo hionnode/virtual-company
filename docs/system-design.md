@@ -561,7 +561,7 @@ The source was a concrete plan for one learner on one project. These are the cha
 
 ## 15. Open questions
 
-- Does Gitea v1.13.0 build and pass its tests on a current Go toolchain, or only in a pinned container? Unverified.
+- ~~Does Gitea v1.13.0 build on a current Go toolchain?~~ Answered 2026-12-14: yes, Go 1.15–1.27, Linux and Apple Silicon, with 4 known failing tests from environment drift and an abort with Go 1.22 on macOS 26. See `docs/build-tests/gitea-v1.13.0.md`.
 - What share of real fix PRs in a typical project are `behavioural` or `signature` coupled? Unknown until a pilot counts them.
 - Does moving `main` between tickets teach or only confuse at L1? An alternative is a fixed snapshot for the first three tickets, choosing tickets whose fixes apply cleanly to it; that needs a backport check per ticket.
 - Is a weekly staff slot the right unit for learners with irregular schedules, or should it be per N tickets?

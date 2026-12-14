@@ -1,0 +1,146 @@
+# github.com/mattn/go-sqlite3
+sqlite3-binding.c: In function ‘sqlite3ShadowTableName’:
+sqlite3-binding.c:112233:9: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+112233 |   zTail = strrchr(zName, '_');
+       |         ^
+sqlite3-binding.c: In function ‘sqlite3SelectNew’:
+sqlite3-binding.c:129019:10: warning: function may return address of local variable [-Wreturn-local-addr]
+129019 |   return pNew;
+       |          ^~~~
+sqlite3-binding.c:128979:10: note: declared here
+128979 |   Select standin;
+       |          ^~~~~~~
+?   	code.gitea.io/gitea/modules/analyze	[no test files]
+ok  	code.gitea.io/gitea/modules/auth	0.078s
+?   	code.gitea.io/gitea/modules/auth/ldap	[no test files]
+?   	code.gitea.io/gitea/modules/auth/oauth2	[no test files]
+ok  	code.gitea.io/gitea/modules/auth/openid	1.005s
+?   	code.gitea.io/gitea/modules/auth/pam	[no test files]
+?   	code.gitea.io/gitea/modules/auth/sso	[no test files]
+ok  	code.gitea.io/gitea/modules/avatar	0.048s
+ok  	code.gitea.io/gitea/modules/base	0.045s
+?   	code.gitea.io/gitea/modules/cache	[no test files]
+ok  	code.gitea.io/gitea/modules/charset	0.098s
+ok  	code.gitea.io/gitea/modules/context	0.093s
+ok  	code.gitea.io/gitea/modules/convert	0.213s
+?   	code.gitea.io/gitea/modules/cron	[no test files]
+ok  	code.gitea.io/gitea/modules/emoji	0.015s
+ok  	code.gitea.io/gitea/modules/eventsource	0.108s
+ok  	code.gitea.io/gitea/modules/generate	0.003s
+ok  	code.gitea.io/gitea/modules/git	0.268s
+?   	code.gitea.io/gitea/modules/git/pipeline	[no test files]
+ok  	code.gitea.io/gitea/modules/gitgraph	0.056s
+?   	code.gitea.io/gitea/modules/graceful	[no test files]
+?   	code.gitea.io/gitea/modules/hcaptcha	[no test files]
+?   	code.gitea.io/gitea/modules/highlight	[no test files]
+?   	code.gitea.io/gitea/modules/httplib	[no test files]
+ok  	code.gitea.io/gitea/modules/indexer/code	0.297s
+ok  	code.gitea.io/gitea/modules/indexer/issues	5.222s
+ok  	code.gitea.io/gitea/modules/indexer/stats	5.186s
+?   	code.gitea.io/gitea/modules/lfs	[no test files]
+ok  	code.gitea.io/gitea/modules/log	0.117s
+ok  	code.gitea.io/gitea/modules/markup	0.221s
+?   	code.gitea.io/gitea/modules/markup/common	[no test files]
+ok  	code.gitea.io/gitea/modules/markup/csv	0.038s
+?   	code.gitea.io/gitea/modules/markup/external	[no test files]
+ok  	code.gitea.io/gitea/modules/markup/markdown	0.073s
+ok  	code.gitea.io/gitea/modules/markup/mdstripper	0.036s
+ok  	code.gitea.io/gitea/modules/markup/orgmode	0.089s
+?   	code.gitea.io/gitea/modules/matchlist	[no test files]
+?   	code.gitea.io/gitea/modules/metrics	[no test files]
+[36m2026/12/14 11:21:31 [0m[32m...s/storage/storage.go:151:[32minitAttachments()[0m [1;32m[I][0m Initialising Attachment storage with type: [1m[0m
+[36m2026/12/14 11:21:31 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/appdata2385046809/attachments[0m
+[36m2026/12/14 11:21:31 [0m[32m...s/storage/storage.go:145:[32minitAvatars()[0m [1;32m[I][0m Initialising Avatar storage with type: [1m[0m
+[36m2026/12/14 11:21:31 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/appdata2385046809/avatars[0m
+[36m2026/12/14 11:21:31 [0m[32m...s/storage/storage.go:163:[32minitRepoAvatars()[0m [1;32m[I][0m Initialising Repository Avatar storage with type: [1m[0m
+[36m2026/12/14 11:21:31 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/appdata2385046809/repo-avatars[0m
+[36m2026/12/14 11:21:31 [0m[32m...s/storage/storage.go:157:[32minitLFS()[0m [1;32m[I][0m Initialising LFS storage with type: [1m[0m
+[36m2026/12/14 11:21:31 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/tmp/appdata2385046809/lfs[0m
+--- FAIL: TestGitHubDownloadRepo (5.51s)
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:94
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709056000,
+        	            	+  ext: (int64) 63709027200,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:100
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709142400,
+        	            	+  ext: (int64) 63709113600,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:281: 
+        	Error Trace:	github_test.go:281
+        	Error:      	Not equal: 
+        	            	expected: []*base.PullRequest{(*base.PullRequest)(0xc0011461e0), (*base.PullRequest)(0xc0011463c0)}
+        	            	actual  : []*base.PullRequest{(*base.PullRequest)(0xc00000c1e0), (*base.PullRequest)(0xc001146000)}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -76,3 +76,3 @@
+        	            	    wall: (uint64) 0,
+        	            	-   ext: (int64) 63713734201,
+        	            	+   ext: (int64) 63877736780,
+        	            	    loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+FAIL
+FAIL	code.gitea.io/gitea/modules/migrations	5.709s
+?   	code.gitea.io/gitea/modules/migrations/base	[no test files]
+ok  	code.gitea.io/gitea/modules/nosql	0.004s
+?   	code.gitea.io/gitea/modules/notification	[no test files]
+ok  	code.gitea.io/gitea/modules/notification/action	0.119s
+?   	code.gitea.io/gitea/modules/notification/base	[no test files]
+?   	code.gitea.io/gitea/modules/notification/indexer	[no test files]
+?   	code.gitea.io/gitea/modules/notification/mail	[no test files]
+?   	code.gitea.io/gitea/modules/notification/ui	[no test files]
+?   	code.gitea.io/gitea/modules/notification/webhook	[no test files]
+?   	code.gitea.io/gitea/modules/options	[no test files]
+ok  	code.gitea.io/gitea/modules/password	0.067s
+?   	code.gitea.io/gitea/modules/pprof	[no test files]
+?   	code.gitea.io/gitea/modules/private	[no test files]
+ok  	code.gitea.io/gitea/modules/process	0.224s
+?   	code.gitea.io/gitea/modules/public	[no test files]
+ok  	code.gitea.io/gitea/modules/queue	1.483s
+?   	code.gitea.io/gitea/modules/recaptcha	[no test files]
+ok  	code.gitea.io/gitea/modules/references	0.046s
+ok  	code.gitea.io/gitea/modules/repofiles	0.772s
+ok  	code.gitea.io/gitea/modules/repository	0.356s
+ok  	code.gitea.io/gitea/modules/secret	0.004s
+?   	code.gitea.io/gitea/modules/session	[no test files]
+ok  	code.gitea.io/gitea/modules/setting	0.057s
+?   	code.gitea.io/gitea/modules/ssh	[no test files]
+?   	code.gitea.io/gitea/modules/storage	[no test files]
+?   	code.gitea.io/gitea/modules/structs	[no test files]
+?   	code.gitea.io/gitea/modules/svg	[no test files]
+ok  	code.gitea.io/gitea/modules/sync	0.006s
+?   	code.gitea.io/gitea/modules/task	[no test files]
+ok  	code.gitea.io/gitea/modules/templates	0.058s
+?   	code.gitea.io/gitea/modules/test	[no test files]
+ok  	code.gitea.io/gitea/modules/timeutil	0.053s
+ok  	code.gitea.io/gitea/modules/upload	0.068s
+ok  	code.gitea.io/gitea/modules/user	0.015s
+ok  	code.gitea.io/gitea/modules/util	0.004s
+ok  	code.gitea.io/gitea/modules/validation	0.050s
+ok  	code.gitea.io/gitea/modules/webhook	0.119s
+FAIL

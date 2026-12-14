@@ -57,7 +57,9 @@ docs/system-design.md                  the design: pipeline, data model, cast, h
 
 ## Worked example
 
-Gitea is used as the example throughout. Facts cited: Go modules arrived in [PR #5743](https://github.com/go-gitea/gitea/pull/5743) (merged 2019-03-27, milestone 1.9.0); the Kanban board in [PR #8346](https://github.com/go-gitea/gitea/pull/8346) (merged 2020-08-17, milestone 1.13.0); [v1.13.0](https://github.com/go-gitea/gitea/releases/tag/v1.13.0) was released on 2020-12-02. Whether that tag builds on a current Go toolchain is unverified.
+Gitea is used as the example throughout. Facts cited: Go modules arrived in [PR #5743](https://github.com/go-gitea/gitea/pull/5743) (merged 2019-03-27, milestone 1.9.0); the Kanban board in [PR #8346](https://github.com/go-gitea/gitea/pull/8346) (merged 2020-08-17, milestone 1.13.0); [v1.13.0](https://github.com/go-gitea/gitea/releases/tag/v1.13.0) was released on 2020-12-02. 
+
+**Build test (2026-12-14):** v1.13.0 builds on Go 1.15 through 1.27, on Linux and on Apple Silicon. 54 of 56 test packages pass; the 4 failing tests fail because of OpenSSH dropping DSA, an expired date window and a live GitHub API call, not because of Go. Avoid Go 1.22 on macOS 26. Full report and raw logs: [`docs/build-tests/gitea-v1.13.0.md`](docs/build-tests/gitea-v1.13.0.md).
 
 ## Credit
 

@@ -1,0 +1,161 @@
+?   	code.gitea.io/gitea/modules/analyze	[no test files]
+?   	code.gitea.io/gitea/modules/auth/ldap	[no test files]
+?   	code.gitea.io/gitea/modules/auth/oauth2	[no test files]
+ok  	code.gitea.io/gitea/modules/auth	0.053s
+?   	code.gitea.io/gitea/modules/auth/pam	[no test files]
+?   	code.gitea.io/gitea/modules/auth/sso	[no test files]
+dyld[4629]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b527/openid.test
+dyld[4629]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/auth/openid	0.007s
+?   	code.gitea.io/gitea/modules/cache	[no test files]
+ok  	code.gitea.io/gitea/modules/avatar	0.055s
+ok  	code.gitea.io/gitea/modules/base	0.046s
+ok  	code.gitea.io/gitea/modules/charset	0.048s
+ok  	code.gitea.io/gitea/modules/context	0.085s
+ok  	code.gitea.io/gitea/modules/convert	0.565s
+?   	code.gitea.io/gitea/modules/cron	[no test files]
+ok  	code.gitea.io/gitea/modules/emoji	0.015s
+?   	code.gitea.io/gitea/modules/git/pipeline	[no test files]
+ok  	code.gitea.io/gitea/modules/eventsource	0.096s
+dyld[4992]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b717/generate.test
+dyld[4992]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/generate	0.005s
+dyld[4993]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b721/git.test
+dyld[4993]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/git	0.004s
+?   	code.gitea.io/gitea/modules/graceful	[no test files]
+?   	code.gitea.io/gitea/modules/hcaptcha	[no test files]
+?   	code.gitea.io/gitea/modules/highlight	[no test files]
+?   	code.gitea.io/gitea/modules/httplib	[no test files]
+ok  	code.gitea.io/gitea/modules/gitgraph	0.033s
+ok  	code.gitea.io/gitea/modules/indexer/code	1.844s
+?   	code.gitea.io/gitea/modules/lfs	[no test files]
+?   	code.gitea.io/gitea/modules/markup/common	[no test files]
+?   	code.gitea.io/gitea/modules/markup/external	[no test files]
+ok  	code.gitea.io/gitea/modules/indexer/issues	6.342s
+ok  	code.gitea.io/gitea/modules/indexer/stats	6.201s
+dyld[5163]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b745/log.test
+dyld[5163]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/log	0.006s
+ok  	code.gitea.io/gitea/modules/markup	0.235s
+ok  	code.gitea.io/gitea/modules/markup/csv	0.052s
+?   	code.gitea.io/gitea/modules/matchlist	[no test files]
+ok  	code.gitea.io/gitea/modules/markup/markdown	0.099s
+ok  	code.gitea.io/gitea/modules/markup/mdstripper	0.049s
+ok  	code.gitea.io/gitea/modules/markup/orgmode	0.046s
+?   	code.gitea.io/gitea/modules/metrics	[no test files]
+?   	code.gitea.io/gitea/modules/migrations/base	[no test files]
+?   	code.gitea.io/gitea/modules/notification	[no test files]
+?   	code.gitea.io/gitea/modules/notification/base	[no test files]
+?   	code.gitea.io/gitea/modules/notification/indexer	[no test files]
+?   	code.gitea.io/gitea/modules/notification/mail	[no test files]
+?   	code.gitea.io/gitea/modules/notification/ui	[no test files]
+?   	code.gitea.io/gitea/modules/notification/webhook	[no test files]
+?   	code.gitea.io/gitea/modules/options	[no test files]
+?   	code.gitea.io/gitea/modules/pprof	[no test files]
+?   	code.gitea.io/gitea/modules/private	[no test files]
+?   	code.gitea.io/gitea/modules/public	[no test files]
+?   	code.gitea.io/gitea/modules/recaptcha	[no test files]
+[36m2026/12/14 11:10:14 [0m[32m...s/storage/storage.go:151:[32minitAttachments()[0m [1;32m[I][0m Initialising Attachment storage with type: [1m[0m
+[36m2026/12/14 11:10:14 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata2111767437/attachments[0m
+[36m2026/12/14 11:10:14 [0m[32m...s/storage/storage.go:145:[32minitAvatars()[0m [1;32m[I][0m Initialising Avatar storage with type: [1m[0m
+[36m2026/12/14 11:10:14 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata2111767437/avatars[0m
+[36m2026/12/14 11:10:14 [0m[32m...s/storage/storage.go:163:[32minitRepoAvatars()[0m [1;32m[I][0m Initialising Repository Avatar storage with type: [1m[0m
+[36m2026/12/14 11:10:14 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata2111767437/repo-avatars[0m
+[36m2026/12/14 11:10:14 [0m[32m...s/storage/storage.go:157:[32minitLFS()[0m [1;32m[I][0m Initialising LFS storage with type: [1m[0m
+[36m2026/12/14 11:10:14 [0m[32m...les/storage/local.go:43:[32mNewLocalStorage()[0m [1;32m[I][0m Creating new Local Storage at [1m/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/appdata2111767437/lfs[0m
+--- FAIL: TestGitHubDownloadRepo (7.05s)
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:94
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.0.0", Description:"Milestone 1.0.0", Deadline:time.Date(2019, time.November, 11, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 8, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 56, 17, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 49, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709056000,
+        	            	+  ext: (int64) 63709027200,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:47: 
+        	Error Trace:	github_test.go:47
+        	            				github_test.go:100
+        	Error:      	Not equal: 
+        	            	expected: &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 8, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	actual  : &base.Milestone{Title:"1.1.0", Description:"Milestone 1.1.0", Deadline:time.Date(2019, time.November, 12, 0, 0, 0, 0, time.UTC), Created:time.Date(2019, time.November, 12, 19, 37, 25, 0, time.UTC), Updated:time.Date(2019, time.November, 12, 21, 39, 27, 0, time.UTC), Closed:time.Date(2019, time.November, 12, 19, 45, 46, 0, time.UTC), State:"closed"}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -5,3 +5,3 @@
+        	            	   wall: (uint64) 0,
+        	            	-  ext: (int64) 63709142400,
+        	            	+  ext: (int64) 63709113600,
+        	            	   loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+    github_test.go:281: 
+        	Error Trace:	github_test.go:281
+        	Error:      	Not equal: 
+        	            	expected: []*base.PullRequest{(*base.PullRequest)(0x140011705a0), (*base.PullRequest)(0x14001170780)}
+        	            	actual  : []*base.PullRequest{(*base.PullRequest)(0x14001170000), (*base.PullRequest)(0x140011701e0)}
+        	            	
+        	            	Diff:
+        	            	--- Expected
+        	            	+++ Actual
+        	            	@@ -76,3 +76,3 @@
+        	            	    wall: (uint64) 0,
+        	            	-   ext: (int64) 63713734201,
+        	            	+   ext: (int64) 63877736780,
+        	            	    loc: (*time.Location)(<nil>)
+        	Test:       	TestGitHubDownloadRepo
+FAIL
+FAIL	code.gitea.io/gitea/modules/migrations	7.708s
+dyld[5460]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b789/nosql.test
+dyld[5460]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/nosql	0.022s
+ok  	code.gitea.io/gitea/modules/notification/action	0.463s
+ok  	code.gitea.io/gitea/modules/password	0.087s
+dyld[5545]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b810/process.test
+dyld[5545]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/process	0.003s
+ok  	code.gitea.io/gitea/modules/queue	1.686s
+ok  	code.gitea.io/gitea/modules/references	0.033s
+?   	code.gitea.io/gitea/modules/session	[no test files]
+?   	code.gitea.io/gitea/modules/ssh	[no test files]
+?   	code.gitea.io/gitea/modules/storage	[no test files]
+?   	code.gitea.io/gitea/modules/structs	[no test files]
+?   	code.gitea.io/gitea/modules/svg	[no test files]
+?   	code.gitea.io/gitea/modules/task	[no test files]
+ok  	code.gitea.io/gitea/modules/repofiles	4.770s
+ok  	code.gitea.io/gitea/modules/repository	0.966s
+dyld[5615]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b829/secret.test
+dyld[5615]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/secret	0.007s
+ok  	code.gitea.io/gitea/modules/setting	0.044s
+dyld[5837]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b864/sync.test
+dyld[5837]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/sync	0.011s
+?   	code.gitea.io/gitea/modules/test	[no test files]
+ok  	code.gitea.io/gitea/modules/templates	0.119s
+ok  	code.gitea.io/gitea/modules/timeutil	0.043s
+ok  	code.gitea.io/gitea/modules/upload	0.129s
+ok  	code.gitea.io/gitea/modules/user	0.037s
+dyld[5904]: missing LC_UUID load command in /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/go-build982324782/b882/util.test
+dyld[5904]: missing LC_UUID load command
+signal: abort trap
+FAIL	code.gitea.io/gitea/modules/util	0.006s
+ok  	code.gitea.io/gitea/modules/validation	0.037s
+ok  	code.gitea.io/gitea/modules/webhook	0.320s
+FAIL
