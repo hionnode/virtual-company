@@ -45,12 +45,16 @@ jobs:
           mkdir -p "$OUT"
           { echo "ref=$REF"; echo "os=${{ matrix.os }}"; echo "runner_arch=$RUNNER_ARCH";
             echo "go_requested=${{ matrix.go }}"; echo "go_version=$(go version)";
-            uname -a | sed 's/^/uname=/'; } | tee "$OUT/env.txt"
+            uname -a | sed 's/^/uname=/'; echo "git=$(git --version)";
+            echo "ssh=$(ssh -V 2>&1)"; } | tee "$OUT/env.txt"
 
       - name: Clone snapshot (shallow)
         run: |
           start=$(date +%s)
           git clone --quiet --depth 1 --branch "$REF" https://github.com/go-gitea/gitea.git src
+          # A tag clone has a detached HEAD and no refs/heads/; modules/git's
+          # TestGetLatestCommitTime reads refs/heads/ of the checkout, so give it a branch.
+          git -C src checkout --quiet -b "snapshot-$REF"
           echo "clone_seconds=$(( $(date +%s) - start ))" >> "$OUT/env.txt"
           echo "clone_size=$(du -sh src | cut -f1)" >> "$OUT/env.txt"
           echo "vendor_dir=$([ -d src/vendor ] && echo yes || echo no)" >> "$OUT/env.txt"
