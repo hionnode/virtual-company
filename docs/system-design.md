@@ -448,7 +448,16 @@ Mechanical measures:
 - **With a mentor:** the mentor keeps `backstage/` on their own machine or account and runs the runner and the cast. The learner runs visible tests locally and pushes a branch for a graded run. This is the only configuration that is more than honour-based.
 - **Solo:** the learner has generated the pack and can read `backstage/`. The split still prevents an agent or a stray `grep` from surfacing the answer. Looking anyway is rung 5 and should be logged as such by the learner.
 
-**The learner's own AI tools (judgment).** If a coding agent writes the fix, the logs record the agent's skill. The pack sets an assistance policy per level and the learner declares assistance per ticket (`assist_declared`). Suggested default: at L1 and L2 an assistant may explain code and errors but may not write the patch; from L3 it is allowed and declared, as at a real job. Tickets solved with a written patch from an assistant do not count as promotion evidence.
+**The learner's own AI tools: an access ladder (owner decision, 2026-12-14; level details are judgment).** Agent access unlocks level by level, and agent practice is taught in parallel, so the learner can debug and write code by hand, knows the system's internals, and builds the vocabulary before leaning on an agent.
+
+| Level | Agent access on tickets | Parallel agent lesson, on toy tasks outside tickets |
+|---|---|---|
+| L1 (intern) | None. Code, debugging and reading by hand | Vocabulary: context window, tools, hallucination, why an agent's claim needs a check |
+| L2 (junior) | Explainer: may explain code, errors and terms, and search the codebase. May not write or edit code | Asking for explanations and verifying them against the code |
+| L3 (engineer) | Pair: may write tests and small edits. The learner must explain every line in review; the senior or coworker may quiz any line | Test-first delegation; reviewing an agent's diff as a reviewer would |
+| L4 (senior track) | Full: multi-file changes from a spec the learner writes. The learner owns every failure | Writing specs and plans for agents, guardrails, evals for agent output |
+
+Every agent session is declared on the ticket (`assist_declared`, with the transcript in `logs/`). A ticket solved with agent-written code above the learner's access level does not count as promotion evidence. **Risk:** models may have memorised the upstream fixes of well-known projects, so from L3 on an agent can leak the answer without any network access. The ticket's activity log records it, and the comparison at Done says how close the patch is to upstream.
 
 ## 10. Level ladder
 
@@ -528,13 +537,19 @@ The source was a concrete plan for one learner on one project. These are the cha
 10. **Director limits.** Caps on unsolicited messages and interrupts, and a quiet switch, so the cast cannot bury the work.
 11. **Stop criteria for the pilot**, including curation time per ticket as a recorded field.
 
-## 14. Open questions
+## 14. Owner decisions, 2026-12-14
+
+- **First user: self-serve.** The learner runs the system alone. The backstage is on their own machine, so hiding answers is honour-based plus logged: the desk/backstage split, the leak check and the comparison at Done make a peek visible rather than impossible. Mentor mode stays in the design as an option.
+- **Links held until Done.** Source cards show verbatim, attributed text while the ticket is open; the issue and PR links appear at Done.
+- **AI agent access is graded by level**, with agent practice taught in parallel (section 9).
+- **Build: one local web app** after the markdown pilot. Self-hosted tools are kept for a different job: standing up the team's own infrastructure (a code host, a CI runner, chat or a board) is a setup hill to climb in onboarding, the way a new hire's first week often is. **(judgment on placement)**
+
+## 15. Open questions
 
 - Does Gitea v1.13.0 build and pass its tests on a current Go toolchain, or only in a pinned container? Unverified.
 - What share of real fix PRs in a typical project are `behavioural` or `signature` coupled? Unknown until a pilot counts them.
 - Does moving `main` between tickets teach or only confuse at L1? An alternative is a fixed snapshot for the first three tickets, choosing tickets whose fixes apply cleanly to it; that needs a backport check per ticket.
 - Is a weekly staff slot the right unit for learners with irregular schedules, or should it be per N tickets?
-- Delaying the issue link and rung-2 source-card URLs until Done bends the plain reading of "verbatim with link". The alternative is to show links always and accept that the fix is one click away. This design chose the delay; the project owner should confirm.
 - How much of the pipeline carries over to projects hosted outside GitHub, or whose debate lives on mailing lists?
 - Can incident tickets be built from real regressions (a bug introduced by a later upstream PR) so that the interrupt is causally connected to the codebase moving? Promising, not designed.
 
