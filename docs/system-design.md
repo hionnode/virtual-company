@@ -315,6 +315,7 @@ All four are fictional and say so if asked. None carries the name, handle or wor
 - Delivers the hint ladder (section 5). The senior chooses wording, not content.
 - Sit-downs per ticket are capped by level and shrink as the learner climbs.
 - Architecture questions get "take that to the staff slot".
+- **Graduates to mentor as the learner climbs** (section 10). Help on tickets shrinks; the relationship deepens. L1: hint-giver. L2: reviewer, with feedback on *how* the learner works (questions asked, debugging habits), not only on the code. L3: mentor, with one 1:1 per ticket arc on growth and no ticket hints. L4: sponsor, who backs the promotion packet in writing and pairs with the learner as a peer. The mentor's feedback cites log lines, the same evidence as promotion. **(judgment)**
 
 ### 4.4 Staff engineer
 
@@ -453,14 +454,14 @@ Mechanical measures:
 
 Budgets are starting values **(judgment)**.
 
-| Level | Staff exchanges per week | Sit-downs per ticket | Coworker intensity | Unlocks |
-|---|---|---|---|---|
-| L1 (intern) | 8 (about 40 min) | 3 | 0, then 1 from ticket 3 | Bug tickets |
-| L2 (junior) | 12 (about 60 min) | 2 | 1 to 2 | Feature tickets, incidents |
-| L3 (engineer) | 18 (about 90 min) | 1 | 2 | Design docs, incident duty |
-| L4 (senior track) | 24 (about 120 min) | On request, logged | 2 | Writing a design proposal with the staff engineer; reviewing the coworker's PRs |
+| Level | Staff exchanges per week | Senior's role | Sit-downs per ticket | Coworker intensity | Unlocks |
+|---|---|---|---|---|---|
+| L1 (intern) | 8 (about 40 min) | Hint-giver | 3 | 0, then 1 from ticket 3 | Bug tickets |
+| L2 (junior) | 12 (about 60 min) | Reviewer: feedback on how the learner works | 2 | 1 to 2 | Feature tickets, incidents |
+| L3 (engineer) | 18 (about 90 min) | Mentor: one 1:1 per arc, no ticket hints | 1 | 2 | Design docs, incident duty |
+| L4 (senior track) | 24 (about 120 min) | Sponsor: backs the packet; pairs as a peer | On request, logged | 2 | Writing a design proposal with the staff engineer; reviewing the coworker's PRs |
 
-Staff time grows and senior time shrinks: more judgment, less hand-holding.
+Staff time grows and senior ticket help shrinks, while the senior moves from hint-giver to mentor and sponsor: more judgment, less hand-holding, a deeper relationship.
 
 Promotion evidence, all computed from `logs/events.jsonl`:
 
